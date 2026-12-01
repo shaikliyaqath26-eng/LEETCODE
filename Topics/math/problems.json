@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-01T16:50:55.175Z",
+  "updatedAt": "2026-12-01T16:51:25.963Z",
   "problems": [
     {
       "frontendId": "7",
@@ -304,6 +304,26 @@
           "path": "0509-fibonacci-number/0509-fibonacci-number.c",
           "sha": "b50206bbc6458cb903dafdf7c99b13213f510387",
           "lastSyncedAt": "2026-12-01T16:35:42.978Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "836",
+      "title": "Rectangle Overlap",
+      "slug": "rectangle-overlap",
+      "problemName": "0836-rectangle-overlap",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/rectangle-overlap/",
+      "folderPath": "0836-rectangle-overlap/",
+      "readmePath": "0836-rectangle-overlap/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0836-rectangle-overlap.c",
+          "path": "0836-rectangle-overlap/0836-rectangle-overlap.c",
+          "sha": "0feca9afd062e42fe8ef52f2569e6f9a7f7aad39",
+          "lastSyncedAt": "2026-12-01T16:51:25.963Z"
         }
       ]
     },
