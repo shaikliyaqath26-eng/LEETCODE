@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-01T16:50:55.175Z",
+  "updatedAt": "2026-12-01T16:52:49.930Z",
   "problems": [
     {
       "frontendId": "35",
@@ -24,6 +24,26 @@
           "path": "0035-search-insert-position/0035-search-insert-position.c",
           "sha": "faebf1bfc2ebe309d0bff9d84ed4569b8d18abfa",
           "lastSyncedAt": "2026-12-01T16:48:36.624Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "69",
+      "title": "Sqrt(x)",
+      "slug": "sqrtx",
+      "problemName": "0069-sqrtx",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sqrtx/",
+      "folderPath": "0069-sqrtx/",
+      "readmePath": "0069-sqrtx/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0069-sqrtx.c",
+          "path": "0069-sqrtx/0069-sqrtx.c",
+          "sha": "e5ec07abf56f5cb72bc67cffde461217e7097b91",
+          "lastSyncedAt": "2026-12-01T16:52:49.930Z"
         }
       ]
     },
