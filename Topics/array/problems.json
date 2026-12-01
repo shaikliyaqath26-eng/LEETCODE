@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T16:52:35.783Z",
+  "updatedAt": "2026-12-01T16:53:01.489Z",
   "problems": [
     {
       "frontendId": "1",
@@ -864,6 +864,26 @@
           "path": "3736-minimum-moves-to-equal-array-elements-iii/3736-minimum-moves-to-equal-array-elements-iii.java",
           "sha": "8a7ea4e80fb60fe9cf822a1abb810d2afd09dfd3",
           "lastSyncedAt": "2026-12-01T16:32:36.733Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3904",
+      "title": "Smallest Stable Index II",
+      "slug": "smallest-stable-index-ii",
+      "problemName": "3904-smallest-stable-index-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-stable-index-ii/",
+      "folderPath": "3904-smallest-stable-index-ii/",
+      "readmePath": "3904-smallest-stable-index-ii/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "3904-smallest-stable-index-ii.c",
+          "path": "3904-smallest-stable-index-ii/3904-smallest-stable-index-ii.c",
+          "sha": "c0f43dab9bf1a7187837b7a35a751e09ee5f0ee8",
+          "lastSyncedAt": "2026-12-01T16:53:01.489Z"
         }
       ]
     }
