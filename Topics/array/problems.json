@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T16:29:50.775Z",
+  "updatedAt": "2026-12-01T16:30:02.077Z",
   "problems": [
     {
       "frontendId": "217",
@@ -24,6 +24,26 @@
           "path": "0217-contains-duplicate/0217-contains-duplicate.java",
           "sha": "30bc1629727497d463946b863f5d4f34ef180c27",
           "lastSyncedAt": "2026-12-01T16:29:07.174Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "804",
+      "title": "Unique Morse Code Words",
+      "slug": "unique-morse-code-words",
+      "problemName": "0804-unique-morse-code-words",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/unique-morse-code-words/",
+      "folderPath": "0804-unique-morse-code-words/",
+      "readmePath": "0804-unique-morse-code-words/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0804-unique-morse-code-words.java",
+          "path": "0804-unique-morse-code-words/0804-unique-morse-code-words.java",
+          "sha": "533787552f9e78a923edb68c1222bc03b1c46003",
+          "lastSyncedAt": "2026-12-01T16:30:02.077Z"
         }
       ]
     },
