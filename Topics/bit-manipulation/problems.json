@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-01T16:36:00.384Z",
+  "updatedAt": "2026-12-01T16:50:17.928Z",
   "problems": [
     {
       "frontendId": "136",
@@ -64,6 +64,26 @@
           "path": "0342-power-of-four/0342-power-of-four.c",
           "sha": "bd7afc43b944ddeb5b18a9a1d88657f5500eb58c",
           "lastSyncedAt": "2026-12-01T16:36:00.384Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1342",
+      "title": "Number of Steps to Reduce a Number to Zero",
+      "slug": "number-of-steps-to-reduce-a-number-to-zero",
+      "problemName": "1342-number-of-steps-to-reduce-a-number-to-zero",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/",
+      "folderPath": "1342-number-of-steps-to-reduce-a-number-to-zero/",
+      "readmePath": "1342-number-of-steps-to-reduce-a-number-to-zero/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "1342-number-of-steps-to-reduce-a-number-to-zero.c",
+          "path": "1342-number-of-steps-to-reduce-a-number-to-zero/1342-number-of-steps-to-reduce-a-number-to-zero.c",
+          "sha": "c1e8eda15f7049336d7bec46a324499e32e24cbe",
+          "lastSyncedAt": "2026-12-01T16:50:17.928Z"
         }
       ]
     }
