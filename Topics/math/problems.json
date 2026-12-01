@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-01T16:34:53.981Z",
+  "updatedAt": "2026-12-01T16:35:23.399Z",
   "problems": [
     {
       "frontendId": "231",
@@ -184,6 +184,26 @@
           "path": "2235-add-two-integers/2235-add-two-integers.java",
           "sha": "dbf613ede2f119920793e490766c7467c19ca0b1",
           "lastSyncedAt": "2026-12-01T16:33:35.586Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2427",
+      "title": "Number of Common Factors",
+      "slug": "number-of-common-factors",
+      "problemName": "2427-number-of-common-factors",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-common-factors/",
+      "folderPath": "2427-number-of-common-factors/",
+      "readmePath": "2427-number-of-common-factors/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2427-number-of-common-factors.java",
+          "path": "2427-number-of-common-factors/2427-number-of-common-factors.java",
+          "sha": "927624f068dcfe7bcea243c0c96d52ca8a3c118b",
+          "lastSyncedAt": "2026-12-01T16:35:23.399Z"
         }
       ]
     },
