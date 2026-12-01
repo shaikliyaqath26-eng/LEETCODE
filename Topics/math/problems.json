@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-01T16:49:44.646Z",
+  "updatedAt": "2026-12-01T16:49:54.856Z",
   "problems": [
     {
       "frontendId": "7",
@@ -544,6 +544,26 @@
           "path": "3360-stone-removal-game/3360-stone-removal-game.java",
           "sha": "5642adbb289770d94ee6cd45f0603b742e3de11e",
           "lastSyncedAt": "2026-12-01T16:28:38.933Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3550",
+      "title": "Smallest Index With Digit Sum Equal to Index",
+      "slug": "smallest-index-with-digit-sum-equal-to-index",
+      "problemName": "3550-smallest-index-with-digit-sum-equal-to-index",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-index-with-digit-sum-equal-to-index/",
+      "folderPath": "3550-smallest-index-with-digit-sum-equal-to-index/",
+      "readmePath": "3550-smallest-index-with-digit-sum-equal-to-index/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "3550-smallest-index-with-digit-sum-equal-to-index.c",
+          "path": "3550-smallest-index-with-digit-sum-equal-to-index/3550-smallest-index-with-digit-sum-equal-to-index.c",
+          "sha": "eed0847713db8999494e79da7c3a9849705b31d5",
+          "lastSyncedAt": "2026-12-01T16:49:54.856Z"
         }
       ]
     },
