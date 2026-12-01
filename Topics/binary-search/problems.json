@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-01T16:48:36.624Z",
+  "updatedAt": "2026-12-01T16:50:55.175Z",
   "problems": [
     {
       "frontendId": "35",
@@ -24,6 +24,26 @@
           "path": "0035-search-insert-position/0035-search-insert-position.c",
           "sha": "faebf1bfc2ebe309d0bff9d84ed4569b8d18abfa",
           "lastSyncedAt": "2026-12-01T16:48:36.624Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "268",
+      "title": "Missing Number",
+      "slug": "missing-number",
+      "problemName": "0268-missing-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/missing-number/",
+      "folderPath": "0268-missing-number/",
+      "readmePath": "0268-missing-number/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0268-missing-number.c",
+          "path": "0268-missing-number/0268-missing-number.c",
+          "sha": "61342eae47d8a0a8969f311622af794568485999",
+          "lastSyncedAt": "2026-12-01T16:50:55.175Z"
         }
       ]
     },
