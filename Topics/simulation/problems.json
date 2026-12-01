@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-01T16:33:07.047Z",
+  "updatedAt": "2026-12-01T16:33:28.126Z",
   "problems": [
     {
       "frontendId": "258",
@@ -64,6 +64,26 @@
           "path": "3360-stone-removal-game/3360-stone-removal-game.java",
           "sha": "5642adbb289770d94ee6cd45f0603b742e3de11e",
           "lastSyncedAt": "2026-12-01T16:28:38.933Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3959",
+      "title": "Check Good Integer",
+      "slug": "check-good-integer",
+      "problemName": "3959-check-good-integer",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-good-integer/",
+      "folderPath": "3959-check-good-integer/",
+      "readmePath": "3959-check-good-integer/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3959-check-good-integer.java",
+          "path": "3959-check-good-integer/3959-check-good-integer.java",
+          "sha": "b851898803e6fe7fd64c9a879b672cac85fce2a7",
+          "lastSyncedAt": "2026-12-01T16:33:28.126Z"
         }
       ]
     }
