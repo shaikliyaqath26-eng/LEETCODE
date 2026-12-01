@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "two-pointers",
+    "name": "Two Pointers",
+    "tagId": "9"
+  },
+  "updatedAt": "2026-12-01T16:29:28.869Z",
+  "problems": [
+    {
+      "frontendId": "922",
+      "title": "Sort Array By Parity II",
+      "slug": "sort-array-by-parity-ii",
+      "problemName": "0922-sort-array-by-parity-ii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-array-by-parity-ii/",
+      "folderPath": "0922-sort-array-by-parity-ii/",
+      "readmePath": "0922-sort-array-by-parity-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0922-sort-array-by-parity-ii.java",
+          "path": "0922-sort-array-by-parity-ii/0922-sort-array-by-parity-ii.java",
+          "sha": "2cb55d602ac7bda4110b9ea125843485751d1c70",
+          "lastSyncedAt": "2026-12-01T16:29:28.869Z"
+        }
+      ]
+    }
+  ]
+}
