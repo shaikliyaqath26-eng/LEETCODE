@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T16:35:10.215Z",
+  "updatedAt": "2026-12-01T16:36:36.643Z",
   "problems": [
     {
       "frontendId": "121",
@@ -524,6 +524,26 @@
           "path": "2089-find-target-indices-after-sorting-array/2089-find-target-indices-after-sorting-array.java",
           "sha": "7d8c4ca796dab38279b2d28fed91e8c0d31b3edb",
           "lastSyncedAt": "2026-12-01T16:35:10.215Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2778",
+      "title": "Sum of Squares of Special Elements ",
+      "slug": "sum-of-squares-of-special-elements",
+      "problemName": "2778-sum-of-squares-of-special-elements",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-squares-of-special-elements/",
+      "folderPath": "2778-sum-of-squares-of-special-elements/",
+      "readmePath": "2778-sum-of-squares-of-special-elements/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "2778-sum-of-squares-of-special-elements.c",
+          "path": "2778-sum-of-squares-of-special-elements/2778-sum-of-squares-of-special-elements.c",
+          "sha": "f34228a0ef38e92614302c4ec9d72765f69a2b34",
+          "lastSyncedAt": "2026-12-01T16:36:36.643Z"
         }
       ]
     },
