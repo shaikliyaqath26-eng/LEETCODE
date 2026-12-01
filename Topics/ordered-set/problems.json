@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "ordered-set",
+    "name": "Ordered Set",
+    "tagId": "61070"
+  },
+  "updatedAt": "2026-12-01T16:51:59.287Z",
+  "problems": [
+    {
+      "frontendId": "3507",
+      "title": "Minimum Pair Removal to Sort Array I",
+      "slug": "minimum-pair-removal-to-sort-array-i",
+      "problemName": "3507-minimum-pair-removal-to-sort-array-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-pair-removal-to-sort-array-i/",
+      "folderPath": "3507-minimum-pair-removal-to-sort-array-i/",
+      "readmePath": "3507-minimum-pair-removal-to-sort-array-i/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "3507-minimum-pair-removal-to-sort-array-i.c",
+          "path": "3507-minimum-pair-removal-to-sort-array-i/3507-minimum-pair-removal-to-sort-array-i.c",
+          "sha": "0705a992be35ae0ecb5c02a8dad090b67c6e51e8",
+          "lastSyncedAt": "2026-12-01T16:51:59.287Z"
+        }
+      ]
+    }
+  ]
+}
