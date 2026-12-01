@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T16:29:39.934Z",
+  "updatedAt": "2026-12-01T16:29:50.775Z",
   "problems": [
     {
       "frontendId": "217",
@@ -64,6 +64,26 @@
           "path": "0922-sort-array-by-parity-ii/0922-sort-array-by-parity-ii.java",
           "sha": "2cb55d602ac7bda4110b9ea125843485751d1c70",
           "lastSyncedAt": "2026-12-01T16:29:28.869Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "929",
+      "title": "Unique Email Addresses",
+      "slug": "unique-email-addresses",
+      "problemName": "0929-unique-email-addresses",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/unique-email-addresses/",
+      "folderPath": "0929-unique-email-addresses/",
+      "readmePath": "0929-unique-email-addresses/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0929-unique-email-addresses.java",
+          "path": "0929-unique-email-addresses/0929-unique-email-addresses.java",
+          "sha": "6656dbee00971ed7b25a757f6cf885eda3e2fa65",
+          "lastSyncedAt": "2026-12-01T16:29:50.775Z"
         }
       ]
     },
