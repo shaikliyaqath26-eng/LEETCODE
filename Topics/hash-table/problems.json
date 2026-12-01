@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-01T16:31:44.640Z",
+  "updatedAt": "2026-12-01T16:33:19.518Z",
   "problems": [
     {
       "frontendId": "217",
@@ -224,6 +224,26 @@
           "path": "3162-find-the-number-of-good-pairs-i/3162-find-the-number-of-good-pairs-i.java",
           "sha": "2853c47ec3fa9ecd2918c19ac2c5b2ef197dd3c3",
           "lastSyncedAt": "2026-12-01T16:27:47.728Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3945",
+      "title": "Digit Frequency Score",
+      "slug": "digit-frequency-score",
+      "problemName": "3945-digit-frequency-score",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/digit-frequency-score/",
+      "folderPath": "3945-digit-frequency-score/",
+      "readmePath": "3945-digit-frequency-score/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3945-digit-frequency-score.java",
+          "path": "3945-digit-frequency-score/3945-digit-frequency-score.java",
+          "sha": "69577f7c299342fe832ffe0fcc097679dd30cefc",
+          "lastSyncedAt": "2026-12-01T16:33:19.518Z"
         }
       ]
     }
