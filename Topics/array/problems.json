@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T16:31:17.169Z",
+  "updatedAt": "2026-12-01T16:31:35.149Z",
   "problems": [
     {
       "frontendId": "217",
@@ -84,6 +84,26 @@
           "path": "0599-minimum-index-sum-of-two-lists/0599-minimum-index-sum-of-two-lists.java",
           "sha": "bd1f00c0d6e089422daa1a7ab9ae7bed37413529",
           "lastSyncedAt": "2026-12-01T16:30:20.515Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "605",
+      "title": "Can Place Flowers",
+      "slug": "can-place-flowers",
+      "problemName": "0605-can-place-flowers",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/can-place-flowers/",
+      "folderPath": "0605-can-place-flowers/",
+      "readmePath": "0605-can-place-flowers/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0605-can-place-flowers.java",
+          "path": "0605-can-place-flowers/0605-can-place-flowers.java",
+          "sha": "e03f572fbece16872f114591bbba7a0c7a3f66c1",
+          "lastSyncedAt": "2026-12-01T16:31:35.149Z"
         }
       ]
     },
