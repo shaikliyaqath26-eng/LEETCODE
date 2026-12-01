@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "game-theory",
+    "name": "Game Theory",
+    "tagId": "61073"
+  },
+  "updatedAt": "2026-12-01T16:34:08.408Z",
+  "problems": [
+    {
+      "frontendId": "1025",
+      "title": "Divisor Game",
+      "slug": "divisor-game",
+      "problemName": "1025-divisor-game",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/divisor-game/",
+      "folderPath": "1025-divisor-game/",
+      "readmePath": "1025-divisor-game/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1025-divisor-game.java",
+          "path": "1025-divisor-game/1025-divisor-game.java",
+          "sha": "9cab4ffcf81172b8501cf83b316ec02e876c9172",
+          "lastSyncedAt": "2026-12-01T16:34:08.408Z"
+        }
+      ]
+    }
+  ]
+}
