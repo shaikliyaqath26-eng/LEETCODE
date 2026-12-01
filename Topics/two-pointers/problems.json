@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-01T16:54:09.730Z",
+  "updatedAt": "2026-12-01T16:54:18.760Z",
   "problems": [
     {
       "frontendId": "11",
@@ -224,6 +224,26 @@
           "path": "2396-strictly-palindromic-number/2396-strictly-palindromic-number.c",
           "sha": "4134429678070774a3b0fd021a223d3f337d0f4b",
           "lastSyncedAt": "2026-12-01T16:37:44.531Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3069",
+      "title": "Distribute Elements Into Two Arrays I",
+      "slug": "distribute-elements-into-two-arrays-i",
+      "problemName": "3069-distribute-elements-into-two-arrays-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/distribute-elements-into-two-arrays-i/",
+      "folderPath": "3069-distribute-elements-into-two-arrays-i/",
+      "readmePath": "3069-distribute-elements-into-two-arrays-i/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "3069-distribute-elements-into-two-arrays-i.c",
+          "path": "3069-distribute-elements-into-two-arrays-i/3069-distribute-elements-into-two-arrays-i.c",
+          "sha": "d557fd238529292b808581f0b2f9fae96c82c262",
+          "lastSyncedAt": "2026-12-01T16:54:18.760Z"
         }
       ]
     }
