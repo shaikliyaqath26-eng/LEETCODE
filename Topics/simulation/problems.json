@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-01T16:33:28.126Z",
+  "updatedAt": "2026-12-01T16:34:26.993Z",
   "problems": [
     {
       "frontendId": "258",
@@ -24,6 +24,26 @@
           "path": "0258-add-digits/0258-add-digits.java",
           "sha": "bd4336f92b516dd9cdd37000f8a338f48e49b68b",
           "lastSyncedAt": "2026-12-01T16:33:07.047Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1688",
+      "title": "Count of Matches in Tournament",
+      "slug": "count-of-matches-in-tournament",
+      "problemName": "1688-count-of-matches-in-tournament",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-of-matches-in-tournament/",
+      "folderPath": "1688-count-of-matches-in-tournament/",
+      "readmePath": "1688-count-of-matches-in-tournament/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1688-count-of-matches-in-tournament.java",
+          "path": "1688-count-of-matches-in-tournament/1688-count-of-matches-in-tournament.java",
+          "sha": "80454541e873b69f79448e3c1887ee6ce6e48169",
+          "lastSyncedAt": "2026-12-01T16:34:26.993Z"
         }
       ]
     },
