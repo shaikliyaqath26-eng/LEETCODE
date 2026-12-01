@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-01T16:51:44.026Z",
+  "updatedAt": "2026-12-01T16:52:29.810Z",
   "problems": [
     {
       "frontendId": "7",
@@ -664,6 +664,26 @@
           "path": "3736-minimum-moves-to-equal-array-elements-iii/3736-minimum-moves-to-equal-array-elements-iii.java",
           "sha": "8a7ea4e80fb60fe9cf822a1abb810d2afd09dfd3",
           "lastSyncedAt": "2026-12-01T16:32:36.733Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3870",
+      "title": "Count Commas in Range",
+      "slug": "count-commas-in-range",
+      "problemName": "3870-count-commas-in-range",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-commas-in-range/",
+      "folderPath": "3870-count-commas-in-range/",
+      "readmePath": "3870-count-commas-in-range/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "3870-count-commas-in-range.c",
+          "path": "3870-count-commas-in-range/3870-count-commas-in-range.c",
+          "sha": "a7ac7cf44d723884e08924c8e5144f76afff66db",
+          "lastSyncedAt": "2026-12-01T16:52:29.810Z"
         }
       ]
     },
