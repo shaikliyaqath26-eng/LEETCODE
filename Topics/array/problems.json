@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T16:50:03.469Z",
+  "updatedAt": "2026-12-01T16:50:12.892Z",
   "problems": [
     {
       "frontendId": "1",
@@ -484,6 +484,26 @@
           "path": "1464-maximum-product-of-two-elements-in-an-array/1464-maximum-product-of-two-elements-in-an-array.java",
           "sha": "8957d1005829a125fdd36410dc10e683086818ad",
           "lastSyncedAt": "2026-12-01T16:30:30.545Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1470",
+      "title": "Shuffle the Array",
+      "slug": "shuffle-the-array",
+      "problemName": "1470-shuffle-the-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/shuffle-the-array/",
+      "folderPath": "1470-shuffle-the-array/",
+      "readmePath": "1470-shuffle-the-array/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "1470-shuffle-the-array.c",
+          "path": "1470-shuffle-the-array/1470-shuffle-the-array.c",
+          "sha": "a6c503742814faffffde2cb28f9a2bd915de0952",
+          "lastSyncedAt": "2026-12-01T16:50:12.892Z"
         }
       ]
     },
