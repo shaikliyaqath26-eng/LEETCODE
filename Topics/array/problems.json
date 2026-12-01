@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T16:27:52.548Z",
+  "updatedAt": "2026-12-01T16:28:07.397Z",
   "problems": [
     {
       "frontendId": "2011",
@@ -44,6 +44,26 @@
           "path": "3162-find-the-number-of-good-pairs-i/3162-find-the-number-of-good-pairs-i.java",
           "sha": "2853c47ec3fa9ecd2918c19ac2c5b2ef197dd3c3",
           "lastSyncedAt": "2026-12-01T16:27:47.728Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3452",
+      "title": "Sum of Good Numbers",
+      "slug": "sum-of-good-numbers",
+      "problemName": "3452-sum-of-good-numbers",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-good-numbers/",
+      "folderPath": "3452-sum-of-good-numbers/",
+      "readmePath": "3452-sum-of-good-numbers/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3452-sum-of-good-numbers.java",
+          "path": "3452-sum-of-good-numbers/3452-sum-of-good-numbers.java",
+          "sha": "e291dfd9d775a8d5441f6092fdbaa21adbe61e0b",
+          "lastSyncedAt": "2026-12-01T16:28:07.397Z"
         }
       ]
     }
