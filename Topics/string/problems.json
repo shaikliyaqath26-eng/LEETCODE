@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-01T16:34:44.643Z",
+  "updatedAt": "2026-12-01T16:37:05.665Z",
   "problems": [
     {
       "frontendId": "387",
@@ -104,6 +104,26 @@
           "path": "0929-unique-email-addresses/0929-unique-email-addresses.java",
           "sha": "6656dbee00971ed7b25a757f6cf885eda3e2fa65",
           "lastSyncedAt": "2026-12-01T16:29:50.775Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1021",
+      "title": "Remove Outermost Parentheses",
+      "slug": "remove-outermost-parentheses",
+      "problemName": "1021-remove-outermost-parentheses",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-outermost-parentheses/",
+      "folderPath": "1021-remove-outermost-parentheses/",
+      "readmePath": "1021-remove-outermost-parentheses/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "1021-remove-outermost-parentheses.c",
+          "path": "1021-remove-outermost-parentheses/1021-remove-outermost-parentheses.c",
+          "sha": "c38dd6f1c3ee4ec277fca2b5f4b3498ec4d3df94",
+          "lastSyncedAt": "2026-12-01T16:37:05.665Z"
         }
       ]
     },
