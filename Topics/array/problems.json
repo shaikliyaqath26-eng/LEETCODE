@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T16:28:28.190Z",
+  "updatedAt": "2026-12-01T16:28:47.631Z",
   "problems": [
     {
       "frontendId": "1512",
@@ -44,6 +44,26 @@
           "path": "1748-sum-of-unique-elements/1748-sum-of-unique-elements.java",
           "sha": "ffdd3c5f57be4a409418a51839e0e8632e3e80a4",
           "lastSyncedAt": "2026-12-01T16:28:28.190Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1848",
+      "title": "Minimum Distance to the Target Element",
+      "slug": "minimum-distance-to-the-target-element",
+      "problemName": "1848-minimum-distance-to-the-target-element",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-distance-to-the-target-element/",
+      "folderPath": "1848-minimum-distance-to-the-target-element/",
+      "readmePath": "1848-minimum-distance-to-the-target-element/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1848-minimum-distance-to-the-target-element.java",
+          "path": "1848-minimum-distance-to-the-target-element/1848-minimum-distance-to-the-target-element.java",
+          "sha": "564bed4020f40800b0cabed90e31fb20c840aa69",
+          "lastSyncedAt": "2026-12-01T16:28:47.631Z"
         }
       ]
     },
