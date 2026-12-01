@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-01T16:50:26.618Z",
+  "updatedAt": "2026-12-01T16:51:15.727Z",
   "problems": [
     {
       "frontendId": "258",
@@ -104,6 +104,26 @@
           "path": "2011-final-value-of-variable-after-performing-operations/2011-final-value-of-variable-after-performing-operations.java",
           "sha": "3b77bf1efce4aeb9b9926048c4c35e57857d2add",
           "lastSyncedAt": "2026-12-01T16:27:52.548Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3174",
+      "title": "Clear Digits",
+      "slug": "clear-digits",
+      "problemName": "3174-clear-digits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/clear-digits/",
+      "folderPath": "3174-clear-digits/",
+      "readmePath": "3174-clear-digits/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "3174-clear-digits.c",
+          "path": "3174-clear-digits/3174-clear-digits.c",
+          "sha": "bc67d79ced167914536ec68868d57ed03f1606ce",
+          "lastSyncedAt": "2026-12-01T16:51:15.727Z"
         }
       ]
     },
