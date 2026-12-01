@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-01T16:30:20.515Z",
+  "updatedAt": "2026-12-01T16:34:44.643Z",
   "problems": [
     {
       "frontendId": "387",
@@ -24,6 +24,26 @@
           "path": "0387-first-unique-character-in-a-string/0387-first-unique-character-in-a-string.java",
           "sha": "8d2531cf5439c41500f6466f2361071e103c17e4",
           "lastSyncedAt": "2026-12-01T16:28:52.466Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "412",
+      "title": "Fizz Buzz",
+      "slug": "fizz-buzz",
+      "problemName": "0412-fizz-buzz",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/fizz-buzz/",
+      "folderPath": "0412-fizz-buzz/",
+      "readmePath": "0412-fizz-buzz/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0412-fizz-buzz.java",
+          "path": "0412-fizz-buzz/0412-fizz-buzz.java",
+          "sha": "b6a9fffb4432e9cbec03dbf5ff63334be805f97a",
+          "lastSyncedAt": "2026-12-01T16:34:44.643Z"
         }
       ]
     },
