@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-01T16:35:42.978Z",
+  "updatedAt": "2026-12-01T16:37:53.946Z",
   "problems": [
     {
       "frontendId": "121",
@@ -44,6 +44,26 @@
           "path": "0509-fibonacci-number/0509-fibonacci-number.c",
           "sha": "b50206bbc6458cb903dafdf7c99b13213f510387",
           "lastSyncedAt": "2026-12-01T16:35:42.978Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "877",
+      "title": "Stone Game",
+      "slug": "stone-game",
+      "problemName": "0877-stone-game",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/stone-game/",
+      "folderPath": "0877-stone-game/",
+      "readmePath": "0877-stone-game/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0877-stone-game.c",
+          "path": "0877-stone-game/0877-stone-game.c",
+          "sha": "5c276e9442d73d21a06c53c341fb53fc9577d368",
+          "lastSyncedAt": "2026-12-01T16:37:53.946Z"
         }
       ]
     },
