@@ -5,7 +5,7 @@
     "name": "Bracket Sequences",
     "tagId": "122055"
   },
-  "updatedAt": "2026-12-01T16:48:45.938Z",
+  "updatedAt": "2026-12-01T16:49:12.050Z",
   "problems": [
     {
       "frontendId": "20",
@@ -44,6 +44,26 @@
           "path": "1021-remove-outermost-parentheses/1021-remove-outermost-parentheses.c",
           "sha": "c38dd6f1c3ee4ec277fca2b5f4b3498ec4d3df94",
           "lastSyncedAt": "2026-12-01T16:37:05.665Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1614",
+      "title": "Maximum Nesting Depth of the Parentheses",
+      "slug": "maximum-nesting-depth-of-the-parentheses",
+      "problemName": "1614-maximum-nesting-depth-of-the-parentheses",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses/",
+      "folderPath": "1614-maximum-nesting-depth-of-the-parentheses/",
+      "readmePath": "1614-maximum-nesting-depth-of-the-parentheses/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "1614-maximum-nesting-depth-of-the-parentheses.c",
+          "path": "1614-maximum-nesting-depth-of-the-parentheses/1614-maximum-nesting-depth-of-the-parentheses.c",
+          "sha": "338a6d6ab31fa7fc66b3c5d6d377b60a6cd65ffc",
+          "lastSyncedAt": "2026-12-01T16:49:12.050Z"
         }
       ]
     }
