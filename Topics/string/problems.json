@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-01T16:49:39.511Z",
+  "updatedAt": "2026-12-01T16:50:26.618Z",
   "problems": [
     {
       "frontendId": "20",
@@ -224,6 +224,26 @@
           "path": "2124-check-if-all-as-appears-before-all-bs/2124-check-if-all-as-appears-before-all-bs.java",
           "sha": "e37dcbb5fc5e2c2f9996a822411f5e93aa0425ab",
           "lastSyncedAt": "2026-12-01T16:29:19.276Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3498",
+      "title": "Reverse Degree of a String",
+      "slug": "reverse-degree-of-a-string",
+      "problemName": "3498-reverse-degree-of-a-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-degree-of-a-string/",
+      "folderPath": "3498-reverse-degree-of-a-string/",
+      "readmePath": "3498-reverse-degree-of-a-string/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "3498-reverse-degree-of-a-string.c",
+          "path": "3498-reverse-degree-of-a-string/3498-reverse-degree-of-a-string.c",
+          "sha": "7c9ed4774aadaffaa723cf16eb77a00c7be3c704",
+          "lastSyncedAt": "2026-12-01T16:50:26.618Z"
         }
       ]
     }
