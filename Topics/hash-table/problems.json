@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-01T16:29:07.174Z",
+  "updatedAt": "2026-12-01T16:29:50.775Z",
   "problems": [
     {
       "frontendId": "217",
@@ -44,6 +44,26 @@
           "path": "0387-first-unique-character-in-a-string/0387-first-unique-character-in-a-string.java",
           "sha": "8d2531cf5439c41500f6466f2361071e103c17e4",
           "lastSyncedAt": "2026-12-01T16:28:52.466Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "929",
+      "title": "Unique Email Addresses",
+      "slug": "unique-email-addresses",
+      "problemName": "0929-unique-email-addresses",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/unique-email-addresses/",
+      "folderPath": "0929-unique-email-addresses/",
+      "readmePath": "0929-unique-email-addresses/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0929-unique-email-addresses.java",
+          "path": "0929-unique-email-addresses/0929-unique-email-addresses.java",
+          "sha": "6656dbee00971ed7b25a757f6cf885eda3e2fa65",
+          "lastSyncedAt": "2026-12-01T16:29:50.775Z"
         }
       ]
     },
