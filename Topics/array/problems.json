@@ -5,8 +5,28 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T16:37:53.946Z",
+  "updatedAt": "2026-12-01T16:48:36.624Z",
   "problems": [
+    {
+      "frontendId": "35",
+      "title": "Search Insert Position",
+      "slug": "search-insert-position",
+      "problemName": "0035-search-insert-position",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/search-insert-position/",
+      "folderPath": "0035-search-insert-position/",
+      "readmePath": "0035-search-insert-position/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0035-search-insert-position.c",
+          "path": "0035-search-insert-position/0035-search-insert-position.c",
+          "sha": "faebf1bfc2ebe309d0bff9d84ed4569b8d18abfa",
+          "lastSyncedAt": "2026-12-01T16:48:36.624Z"
+        }
+      ]
+    },
     {
       "frontendId": "121",
       "title": "Best Time to Buy and Sell Stock",
