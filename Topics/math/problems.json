@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-01T16:33:07.047Z",
+  "updatedAt": "2026-12-01T16:33:19.518Z",
   "problems": [
     {
       "frontendId": "258",
@@ -104,6 +104,26 @@
           "path": "3736-minimum-moves-to-equal-array-elements-iii/3736-minimum-moves-to-equal-array-elements-iii.java",
           "sha": "8a7ea4e80fb60fe9cf822a1abb810d2afd09dfd3",
           "lastSyncedAt": "2026-12-01T16:32:36.733Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3945",
+      "title": "Digit Frequency Score",
+      "slug": "digit-frequency-score",
+      "problemName": "3945-digit-frequency-score",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/digit-frequency-score/",
+      "folderPath": "3945-digit-frequency-score/",
+      "readmePath": "3945-digit-frequency-score/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3945-digit-frequency-score.java",
+          "path": "3945-digit-frequency-score/3945-digit-frequency-score.java",
+          "sha": "69577f7c299342fe832ffe0fcc097679dd30cefc",
+          "lastSyncedAt": "2026-12-01T16:33:19.518Z"
         }
       ]
     }
