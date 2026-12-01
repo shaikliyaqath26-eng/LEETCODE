@@ -5,8 +5,28 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-01T16:33:19.518Z",
+  "updatedAt": "2026-12-01T16:36:51.598Z",
   "problems": [
+    {
+      "frontendId": "202",
+      "title": "Happy Number",
+      "slug": "happy-number",
+      "problemName": "0202-happy-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/happy-number/",
+      "folderPath": "0202-happy-number/",
+      "readmePath": "0202-happy-number/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0202-happy-number.c",
+          "path": "0202-happy-number/0202-happy-number.c",
+          "sha": "9b5f6f76244cf526572b877ef3e5bfb221a473b3",
+          "lastSyncedAt": "2026-12-01T16:36:51.598Z"
+        }
+      ]
+    },
     {
       "frontendId": "217",
       "title": "Contains Duplicate",
