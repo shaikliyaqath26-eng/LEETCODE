@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-01T16:32:36.733Z",
+  "updatedAt": "2026-12-01T16:33:01.460Z",
   "problems": [
     {
       "frontendId": "1512",
@@ -24,6 +24,26 @@
           "path": "1512-number-of-good-pairs/1512-number-of-good-pairs.java",
           "sha": "df44fc27124aac9f3f70b0879e022b79a7ae869d",
           "lastSyncedAt": "2026-12-01T16:28:12.535Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3099",
+      "title": "Harshad Number",
+      "slug": "harshad-number",
+      "problemName": "3099-harshad-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/harshad-number/",
+      "folderPath": "3099-harshad-number/",
+      "readmePath": "3099-harshad-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3099-harshad-number.java",
+          "path": "3099-harshad-number/3099-harshad-number.java",
+          "sha": "c41d205c5012afcdbe3792cf7e5d8a6276433d88",
+          "lastSyncedAt": "2026-12-01T16:33:01.460Z"
         }
       ]
     },
