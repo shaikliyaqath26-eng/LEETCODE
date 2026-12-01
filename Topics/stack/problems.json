@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-01T16:49:12.050Z",
+  "updatedAt": "2026-12-01T16:51:15.727Z",
   "problems": [
     {
       "frontendId": "20",
@@ -84,6 +84,26 @@
           "path": "1614-maximum-nesting-depth-of-the-parentheses/1614-maximum-nesting-depth-of-the-parentheses.c",
           "sha": "338a6d6ab31fa7fc66b3c5d6d377b60a6cd65ffc",
           "lastSyncedAt": "2026-12-01T16:49:12.050Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3174",
+      "title": "Clear Digits",
+      "slug": "clear-digits",
+      "problemName": "3174-clear-digits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/clear-digits/",
+      "folderPath": "3174-clear-digits/",
+      "readmePath": "3174-clear-digits/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "3174-clear-digits.c",
+          "path": "3174-clear-digits/3174-clear-digits.c",
+          "sha": "bc67d79ced167914536ec68868d57ed03f1606ce",
+          "lastSyncedAt": "2026-12-01T16:51:15.727Z"
         }
       ]
     }
