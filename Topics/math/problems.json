@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-01T16:49:21.408Z",
+  "updatedAt": "2026-12-01T16:49:44.646Z",
   "problems": [
     {
       "frontendId": "7",
@@ -44,6 +44,26 @@
           "path": "0066-plus-one/0066-plus-one.c",
           "sha": "17f6722620056d33c4cd5d6a5d66e7cc858246c5",
           "lastSyncedAt": "2026-12-01T16:48:56.394Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "70",
+      "title": "Climbing Stairs",
+      "slug": "climbing-stairs",
+      "problemName": "0070-climbing-stairs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/climbing-stairs/",
+      "folderPath": "0070-climbing-stairs/",
+      "readmePath": "0070-climbing-stairs/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0070-climbing-stairs.c",
+          "path": "0070-climbing-stairs/0070-climbing-stairs.c",
+          "sha": "5b906f62d905cea7b43235c9eca0c842f3869e8d",
+          "lastSyncedAt": "2026-12-01T16:49:44.646Z"
         }
       ]
     },
