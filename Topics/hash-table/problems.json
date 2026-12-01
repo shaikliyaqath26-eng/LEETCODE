@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-01T16:49:03.870Z",
+  "updatedAt": "2026-12-01T16:50:33.780Z",
   "problems": [
     {
       "frontendId": "1",
@@ -24,6 +24,26 @@
           "path": "0001-two-sum/0001-two-sum.c",
           "sha": "7cefee7c252fcfea5fb342b4beff42e42e54a0fa",
           "lastSyncedAt": "2026-12-01T16:49:03.870Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "160",
+      "title": "Intersection of Two Linked Lists",
+      "slug": "intersection-of-two-linked-lists",
+      "problemName": "0160-intersection-of-two-linked-lists",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/intersection-of-two-linked-lists/",
+      "folderPath": "0160-intersection-of-two-linked-lists/",
+      "readmePath": "0160-intersection-of-two-linked-lists/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0160-intersection-of-two-linked-lists.c",
+          "path": "0160-intersection-of-two-linked-lists/0160-intersection-of-two-linked-lists.c",
+          "sha": "9d17928801f6a0c610bcbd9b8fa7739a8a91fed5",
+          "lastSyncedAt": "2026-12-01T16:50:33.780Z"
         }
       ]
     },
