@@ -5,8 +5,28 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-01T16:35:10.215Z",
+  "updatedAt": "2026-12-01T16:36:21.993Z",
   "problems": [
+    {
+      "frontendId": "367",
+      "title": "Valid Perfect Square",
+      "slug": "valid-perfect-square",
+      "problemName": "0367-valid-perfect-square",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-perfect-square/",
+      "folderPath": "0367-valid-perfect-square/",
+      "readmePath": "0367-valid-perfect-square/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0367-valid-perfect-square.c",
+          "path": "0367-valid-perfect-square/0367-valid-perfect-square.c",
+          "sha": "fed77bfd8172a5c06630689633b7d5459e60c174",
+          "lastSyncedAt": "2026-12-01T16:36:21.993Z"
+        }
+      ]
+    },
     {
       "frontendId": "1351",
       "title": "Count Negative Numbers in a Sorted Matrix",
