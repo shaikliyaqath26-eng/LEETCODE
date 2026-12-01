@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-01T16:30:41.031Z",
+  "updatedAt": "2026-12-01T16:32:14.152Z",
   "problems": [
     {
       "frontendId": "217",
@@ -104,6 +104,26 @@
           "path": "0922-sort-array-by-parity-ii/0922-sort-array-by-parity-ii.java",
           "sha": "2cb55d602ac7bda4110b9ea125843485751d1c70",
           "lastSyncedAt": "2026-12-01T16:29:28.869Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1385",
+      "title": "Find the Distance Value Between Two Arrays",
+      "slug": "find-the-distance-value-between-two-arrays",
+      "problemName": "1385-find-the-distance-value-between-two-arrays",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-distance-value-between-two-arrays/",
+      "folderPath": "1385-find-the-distance-value-between-two-arrays/",
+      "readmePath": "1385-find-the-distance-value-between-two-arrays/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1385-find-the-distance-value-between-two-arrays.java",
+          "path": "1385-find-the-distance-value-between-two-arrays/1385-find-the-distance-value-between-two-arrays.java",
+          "sha": "20f51898840a74b8a5de0b5bf5f5fd85cf056e74",
+          "lastSyncedAt": "2026-12-01T16:32:14.152Z"
         }
       ]
     },
