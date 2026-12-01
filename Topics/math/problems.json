@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-01T16:33:28.126Z",
+  "updatedAt": "2026-12-01T16:33:35.586Z",
   "problems": [
     {
       "frontendId": "258",
@@ -44,6 +44,26 @@
           "path": "1512-number-of-good-pairs/1512-number-of-good-pairs.java",
           "sha": "df44fc27124aac9f3f70b0879e022b79a7ae869d",
           "lastSyncedAt": "2026-12-01T16:28:12.535Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2235",
+      "title": "Add Two Integers",
+      "slug": "add-two-integers",
+      "problemName": "2235-add-two-integers",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/add-two-integers/",
+      "folderPath": "2235-add-two-integers/",
+      "readmePath": "2235-add-two-integers/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2235-add-two-integers.java",
+          "path": "2235-add-two-integers/2235-add-two-integers.java",
+          "sha": "dbf613ede2f119920793e490766c7467c19ca0b1",
+          "lastSyncedAt": "2026-12-01T16:33:35.586Z"
         }
       ]
     },
