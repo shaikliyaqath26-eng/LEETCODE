@@ -5,7 +5,7 @@
     "name": "Enumeration",
     "tagId": "61066"
   },
-  "updatedAt": "2026-12-01T16:35:23.399Z",
+  "updatedAt": "2026-12-01T16:36:36.643Z",
   "problems": [
     {
       "frontendId": "1952",
@@ -44,6 +44,26 @@
           "path": "2427-number-of-common-factors/2427-number-of-common-factors.java",
           "sha": "927624f068dcfe7bcea243c0c96d52ca8a3c118b",
           "lastSyncedAt": "2026-12-01T16:35:23.399Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2778",
+      "title": "Sum of Squares of Special Elements ",
+      "slug": "sum-of-squares-of-special-elements",
+      "problemName": "2778-sum-of-squares-of-special-elements",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-squares-of-special-elements/",
+      "folderPath": "2778-sum-of-squares-of-special-elements/",
+      "readmePath": "2778-sum-of-squares-of-special-elements/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "2778-sum-of-squares-of-special-elements.c",
+          "path": "2778-sum-of-squares-of-special-elements/2778-sum-of-squares-of-special-elements.c",
+          "sha": "f34228a0ef38e92614302c4ec9d72765f69a2b34",
+          "lastSyncedAt": "2026-12-01T16:36:36.643Z"
         }
       ]
     }
