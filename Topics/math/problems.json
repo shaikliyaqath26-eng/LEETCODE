@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-01T16:34:08.408Z",
+  "updatedAt": "2026-12-01T16:34:26.993Z",
   "problems": [
     {
       "frontendId": "258",
@@ -84,6 +84,26 @@
           "path": "1512-number-of-good-pairs/1512-number-of-good-pairs.java",
           "sha": "df44fc27124aac9f3f70b0879e022b79a7ae869d",
           "lastSyncedAt": "2026-12-01T16:28:12.535Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1688",
+      "title": "Count of Matches in Tournament",
+      "slug": "count-of-matches-in-tournament",
+      "problemName": "1688-count-of-matches-in-tournament",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-of-matches-in-tournament/",
+      "folderPath": "1688-count-of-matches-in-tournament/",
+      "readmePath": "1688-count-of-matches-in-tournament/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1688-count-of-matches-in-tournament.java",
+          "path": "1688-count-of-matches-in-tournament/1688-count-of-matches-in-tournament.java",
+          "sha": "80454541e873b69f79448e3c1887ee6ce6e48169",
+          "lastSyncedAt": "2026-12-01T16:34:26.993Z"
         }
       ]
     },
