@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-01T16:30:20.515Z",
+  "updatedAt": "2026-12-01T16:30:55.193Z",
   "problems": [
     {
       "frontendId": "217",
@@ -64,6 +64,26 @@
           "path": "0599-minimum-index-sum-of-two-lists/0599-minimum-index-sum-of-two-lists.java",
           "sha": "bd1f00c0d6e089422daa1a7ab9ae7bed37413529",
           "lastSyncedAt": "2026-12-01T16:30:20.515Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "705",
+      "title": "Design HashSet",
+      "slug": "design-hashset",
+      "problemName": "0705-design-hashset",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/design-hashset/",
+      "folderPath": "0705-design-hashset/",
+      "readmePath": "0705-design-hashset/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0705-design-hashset.java",
+          "path": "0705-design-hashset/0705-design-hashset.java",
+          "sha": "28e4fe690f6db3e7a6d6b5bcb675a656dbf9e066",
+          "lastSyncedAt": "2026-12-01T16:30:55.193Z"
         }
       ]
     },
