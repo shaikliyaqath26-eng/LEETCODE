@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-01T16:51:59.287Z",
+  "updatedAt": "2026-12-01T16:53:40.450Z",
   "problems": [
     {
       "frontendId": "1",
@@ -64,6 +64,26 @@
           "path": "0160-intersection-of-two-linked-lists/0160-intersection-of-two-linked-lists.c",
           "sha": "9d17928801f6a0c610bcbd9b8fa7739a8a91fed5",
           "lastSyncedAt": "2026-12-01T16:50:33.780Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "169",
+      "title": "Majority Element",
+      "slug": "majority-element",
+      "problemName": "0169-majority-element",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/majority-element/",
+      "folderPath": "0169-majority-element/",
+      "readmePath": "0169-majority-element/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0169-majority-element.c",
+          "path": "0169-majority-element/0169-majority-element.c",
+          "sha": "dfdb0731a6aa65d85089a933fac0beb07578f471",
+          "lastSyncedAt": "2026-12-01T16:53:40.450Z"
         }
       ]
     },
