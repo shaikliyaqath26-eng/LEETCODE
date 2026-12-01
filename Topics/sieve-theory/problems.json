@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "sieve-theory",
+    "name": "Sieve Theory",
+    "tagId": "122048"
+  },
+  "updatedAt": "2026-12-01T16:33:50.250Z",
+  "problems": [
+    {
+      "frontendId": "1952",
+      "title": "Three Divisors",
+      "slug": "three-divisors",
+      "problemName": "1952-three-divisors",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/three-divisors/",
+      "folderPath": "1952-three-divisors/",
+      "readmePath": "1952-three-divisors/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1952-three-divisors.java",
+          "path": "1952-three-divisors/1952-three-divisors.java",
+          "sha": "9ec36d71261c72069d5f64a0a618b0d5e4578610",
+          "lastSyncedAt": "2026-12-01T16:33:50.250Z"
+        }
+      ]
+    }
+  ]
+}
