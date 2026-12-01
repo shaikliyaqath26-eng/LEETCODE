@@ -12,7 +12,7 @@ My daily Leetcode problem-solving journey.
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 91 days | 91 days | 101 |
+| 91 days | 91 days | 102 |
 
 | Date | Problems |
 | --- | ---: |
