@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-01T16:55:06.977Z",
+  "updatedAt": "2026-12-01T16:55:13.765Z",
   "problems": [
     {
       "frontendId": "11",
@@ -24,6 +24,26 @@
           "path": "0011-container-with-most-water/0011-container-with-most-water.c",
           "sha": "67b98f2819dc1be6cec7821c1c66a2ba40b8dd5c",
           "lastSyncedAt": "2026-12-01T16:51:49.045Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "19",
+      "title": "Remove Nth Node From End of List",
+      "slug": "remove-nth-node-from-end-of-list",
+      "problemName": "0019-remove-nth-node-from-end-of-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/",
+      "folderPath": "0019-remove-nth-node-from-end-of-list/",
+      "readmePath": "0019-remove-nth-node-from-end-of-list/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0019-remove-nth-node-from-end-of-list.c",
+          "path": "0019-remove-nth-node-from-end-of-list/0019-remove-nth-node-from-end-of-list.c",
+          "sha": "40da220422e071a51bf0029392dcbd9687aee682",
+          "lastSyncedAt": "2026-12-01T16:55:13.765Z"
         }
       ]
     },
