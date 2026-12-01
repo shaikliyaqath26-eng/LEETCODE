@@ -5,8 +5,28 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-01T16:29:28.869Z",
+  "updatedAt": "2026-12-01T16:29:39.934Z",
   "problems": [
+    {
+      "frontendId": "905",
+      "title": "Sort Array By Parity",
+      "slug": "sort-array-by-parity",
+      "problemName": "0905-sort-array-by-parity",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-array-by-parity/",
+      "folderPath": "0905-sort-array-by-parity/",
+      "readmePath": "0905-sort-array-by-parity/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0905-sort-array-by-parity.java",
+          "path": "0905-sort-array-by-parity/0905-sort-array-by-parity.java",
+          "sha": "ab57b182c3303b3cd87cf199b84a602172fc0cf5",
+          "lastSyncedAt": "2026-12-01T16:29:39.934Z"
+        }
+      ]
+    },
     {
       "frontendId": "922",
       "title": "Sort Array By Parity II",
