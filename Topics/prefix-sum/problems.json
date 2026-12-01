@@ -5,8 +5,28 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-01T16:53:01.489Z",
+  "updatedAt": "2026-12-01T16:53:11.365Z",
   "problems": [
+    {
+      "frontendId": "3903",
+      "title": "Smallest Stable Index I",
+      "slug": "smallest-stable-index-i",
+      "problemName": "3903-smallest-stable-index-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-stable-index-i/",
+      "folderPath": "3903-smallest-stable-index-i/",
+      "readmePath": "3903-smallest-stable-index-i/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "3903-smallest-stable-index-i.c",
+          "path": "3903-smallest-stable-index-i/3903-smallest-stable-index-i.c",
+          "sha": "3570b5bd6d899f84d707117f93b6d2ef3338778d",
+          "lastSyncedAt": "2026-12-01T16:53:11.365Z"
+        }
+      ]
+    },
     {
       "frontendId": "3904",
       "title": "Smallest Stable Index II",
