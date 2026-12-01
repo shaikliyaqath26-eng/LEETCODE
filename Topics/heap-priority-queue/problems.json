@@ -5,8 +5,28 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2026-12-01T16:30:30.545Z",
+  "updatedAt": "2026-12-01T16:30:41.031Z",
   "problems": [
+    {
+      "frontendId": "506",
+      "title": "Relative Ranks",
+      "slug": "relative-ranks",
+      "problemName": "0506-relative-ranks",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/relative-ranks/",
+      "folderPath": "0506-relative-ranks/",
+      "readmePath": "0506-relative-ranks/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0506-relative-ranks.java",
+          "path": "0506-relative-ranks/0506-relative-ranks.java",
+          "sha": "46d4183b79fbc297eaa7e5474feaf011ae6d03ab",
+          "lastSyncedAt": "2026-12-01T16:30:41.031Z"
+        }
+      ]
+    },
     {
       "frontendId": "1464",
       "title": "Maximum Product of Two Elements in an Array",
