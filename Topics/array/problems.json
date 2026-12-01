@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T16:53:11.365Z",
+  "updatedAt": "2026-12-01T16:53:18.410Z",
   "problems": [
     {
       "frontendId": "1",
@@ -864,6 +864,26 @@
           "path": "3736-minimum-moves-to-equal-array-elements-iii/3736-minimum-moves-to-equal-array-elements-iii.java",
           "sha": "8a7ea4e80fb60fe9cf822a1abb810d2afd09dfd3",
           "lastSyncedAt": "2026-12-01T16:32:36.733Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3876",
+      "title": "Construct Uniform Parity Array II",
+      "slug": "construct-uniform-parity-array-ii",
+      "problemName": "3876-construct-uniform-parity-array-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/construct-uniform-parity-array-ii/",
+      "folderPath": "3876-construct-uniform-parity-array-ii/",
+      "readmePath": "3876-construct-uniform-parity-array-ii/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "3876-construct-uniform-parity-array-ii.c",
+          "path": "3876-construct-uniform-parity-array-ii/3876-construct-uniform-parity-array-ii.c",
+          "sha": "b2cc08fecb53cd7d639a013a2b96fe9c97c61aa8",
+          "lastSyncedAt": "2026-12-01T16:53:18.410Z"
         }
       ]
     },
