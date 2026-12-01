@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T16:29:07.174Z",
+  "updatedAt": "2026-12-01T16:29:24.295Z",
   "problems": [
     {
       "frontendId": "217",
@@ -44,6 +44,26 @@
           "path": "1512-number-of-good-pairs/1512-number-of-good-pairs.java",
           "sha": "df44fc27124aac9f3f70b0879e022b79a7ae869d",
           "lastSyncedAt": "2026-12-01T16:28:12.535Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1550",
+      "title": "Three Consecutive Odds",
+      "slug": "three-consecutive-odds",
+      "problemName": "1550-three-consecutive-odds",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/three-consecutive-odds/",
+      "folderPath": "1550-three-consecutive-odds/",
+      "readmePath": "1550-three-consecutive-odds/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1550-three-consecutive-odds.java",
+          "path": "1550-three-consecutive-odds/1550-three-consecutive-odds.java",
+          "sha": "f837748538a39917ad8cc25639ddaaae0cbf905a",
+          "lastSyncedAt": "2026-12-01T16:29:24.295Z"
         }
       ]
     },
