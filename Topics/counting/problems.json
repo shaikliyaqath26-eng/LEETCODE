@@ -5,8 +5,28 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-12-01T16:28:52.466Z",
+  "updatedAt": "2026-12-01T16:53:40.450Z",
   "problems": [
+    {
+      "frontendId": "169",
+      "title": "Majority Element",
+      "slug": "majority-element",
+      "problemName": "0169-majority-element",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/majority-element/",
+      "folderPath": "0169-majority-element/",
+      "readmePath": "0169-majority-element/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0169-majority-element.c",
+          "path": "0169-majority-element/0169-majority-element.c",
+          "sha": "dfdb0731a6aa65d85089a933fac0beb07578f471",
+          "lastSyncedAt": "2026-12-01T16:53:40.450Z"
+        }
+      ]
+    },
     {
       "frontendId": "387",
       "title": "First Unique Character in a String",
