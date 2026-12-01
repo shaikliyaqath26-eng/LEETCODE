@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-01T16:28:52.466Z",
+  "updatedAt": "2026-12-01T16:29:19.276Z",
   "problems": [
     {
       "frontendId": "387",
@@ -44,6 +44,26 @@
           "path": "2011-final-value-of-variable-after-performing-operations/2011-final-value-of-variable-after-performing-operations.java",
           "sha": "3b77bf1efce4aeb9b9926048c4c35e57857d2add",
           "lastSyncedAt": "2026-12-01T16:27:52.548Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2124",
+      "title": "Check if All A's Appears Before All B's",
+      "slug": "check-if-all-as-appears-before-all-bs",
+      "problemName": "2124-check-if-all-as-appears-before-all-bs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/",
+      "folderPath": "2124-check-if-all-as-appears-before-all-bs/",
+      "readmePath": "2124-check-if-all-as-appears-before-all-bs/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2124-check-if-all-as-appears-before-all-bs.java",
+          "path": "2124-check-if-all-as-appears-before-all-bs/2124-check-if-all-as-appears-before-all-bs.java",
+          "sha": "e37dcbb5fc5e2c2f9996a822411f5e93aa0425ab",
+          "lastSyncedAt": "2026-12-01T16:29:19.276Z"
         }
       ]
     }
