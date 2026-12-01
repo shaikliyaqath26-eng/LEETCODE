@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-01T16:28:12.535Z",
+  "updatedAt": "2026-12-01T16:28:28.190Z",
   "problems": [
     {
       "frontendId": "1512",
@@ -24,6 +24,26 @@
           "path": "1512-number-of-good-pairs/1512-number-of-good-pairs.java",
           "sha": "df44fc27124aac9f3f70b0879e022b79a7ae869d",
           "lastSyncedAt": "2026-12-01T16:28:12.535Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1748",
+      "title": "Sum of Unique Elements",
+      "slug": "sum-of-unique-elements",
+      "problemName": "1748-sum-of-unique-elements",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-unique-elements/",
+      "folderPath": "1748-sum-of-unique-elements/",
+      "readmePath": "1748-sum-of-unique-elements/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1748-sum-of-unique-elements.java",
+          "path": "1748-sum-of-unique-elements/1748-sum-of-unique-elements.java",
+          "sha": "ffdd3c5f57be4a409418a51839e0e8632e3e80a4",
+          "lastSyncedAt": "2026-12-01T16:28:28.190Z"
         }
       ]
     },
