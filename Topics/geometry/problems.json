@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "geometry",
+    "name": "Geometry",
+    "tagId": "38"
+  },
+  "updatedAt": "2026-12-01T16:51:25.963Z",
+  "problems": [
+    {
+      "frontendId": "836",
+      "title": "Rectangle Overlap",
+      "slug": "rectangle-overlap",
+      "problemName": "0836-rectangle-overlap",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/rectangle-overlap/",
+      "folderPath": "0836-rectangle-overlap/",
+      "readmePath": "0836-rectangle-overlap/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0836-rectangle-overlap.c",
+          "path": "0836-rectangle-overlap/0836-rectangle-overlap.c",
+          "sha": "0feca9afd062e42fe8ef52f2569e6f9a7f7aad39",
+          "lastSyncedAt": "2026-12-01T16:51:25.963Z"
+        }
+      ]
+    }
+  ]
+}
