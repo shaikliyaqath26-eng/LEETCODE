@@ -6,17 +6,16 @@ My daily Leetcode problem-solving journey.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 102 | 94 | 8 | 0 |
+| 103 | 95 | 8 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 91 days | 91 days | 102 |
+| 92 days | 92 days | 102 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-18 | 1 |
 | 2026-11-19 | 1 |
 | 2026-11-20 | 1 |
 | 2026-11-21 | 1 |
@@ -30,17 +29,18 @@ My daily Leetcode problem-solving journey.
 | 2026-11-29 | 1 |
 | 2026-11-30 | 1 |
 | 2026-12-01 | 1 |
+| 2026-12-02 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 53 | 52% |
-| Math | 40 | 39% |
-| Hash Table | 19 | 19% |
+| Array | 54 | 52% |
+| Math | 41 | 40% |
+| Hash Table | 19 | 18% |
 | Two Pointers | 17 | 17% |
+| Sorting | 14 | 14% |
 | String | 14 | 14% |
-| Sorting | 13 | 13% |
 | Simulation | 11 | 11% |
 | Linked List | 8 | 8% |
 | Binary Search | 7 | 7% |
@@ -50,7 +50,7 @@ My daily Leetcode problem-solving journey.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 53 |
+| [Array](Topics/array/) | 54 |
 | [Binary Search](Topics/binary-search/) | 7 |
 | [Binary Tree](Topics/binary-tree/) | 3 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 5 |
@@ -80,7 +80,7 @@ My daily Leetcode problem-solving journey.
 | [Impartial Game](Topics/impartial-game/) | 2 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 8 |
-| [Math](Topics/math/) | 40 |
+| [Math](Topics/math/) | 41 |
 | [Matrix](Topics/matrix/) | 1 |
 | [Memoization](Topics/memoization/) | 2 |
 | [Minimax](Topics/minimax-algorithm/) | 2 |
@@ -95,7 +95,7 @@ My daily Leetcode problem-solving journey.
 | [Recursion](Topics/recursion/) | 5 |
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
 | [Simulation](Topics/simulation/) | 11 |
-| [Sorting](Topics/sorting/) | 13 |
+| [Sorting](Topics/sorting/) | 14 |
 | [Stack](Topics/stack/) | 5 |
 | [String](Topics/string/) | 14 |
 | [String Matching](Topics/string-matching/) | 1 |
