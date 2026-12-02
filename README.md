@@ -89,7 +89,7 @@ My daily Leetcode problem-solving journey.
 | [Nim Game](Topics/nim-game/) | 1 |
 | [Number Theory](Topics/number-theory/) | 3 |
 | [Ordered Set](Topics/ordered-set/) | 1 |
-| [Prefix Sum](Topics/prefix-sum/) | 3 |
+| [prefix-sum](Topics/prefix-sum/) | 0 |
 | [Prime Factorization](Topics/prime-factorization/) | 1 |
 | [Queue](Topics/queue/) | 1 |
 | [Recursion](Topics/recursion/) | 5 |
