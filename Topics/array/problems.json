@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-04T16:27:06.808Z",
+  "updatedAt": "2026-12-04T16:27:37.515Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1003,7 +1003,7 @@
           "filename": "3550-smallest-index-with-digit-sum-equal-to-index.c",
           "path": "3550-smallest-index-with-digit-sum-equal-to-index/3550-smallest-index-with-digit-sum-equal-to-index.c",
           "sha": "eed0847713db8999494e79da7c3a9849705b31d5",
-          "lastSyncedAt": "2026-12-01T16:49:54.856Z"
+          "lastSyncedAt": "2026-12-04T16:27:37.515Z"
         }
       ]
     },
