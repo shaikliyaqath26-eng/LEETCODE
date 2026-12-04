@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-04T16:21:55.806Z",
+  "updatedAt": "2026-12-04T16:22:01.921Z",
   "problems": [
     {
       "frontendId": "1",
@@ -483,7 +483,7 @@
           "filename": "0804-unique-morse-code-words.java",
           "path": "0804-unique-morse-code-words/0804-unique-morse-code-words.java",
           "sha": "533787552f9e78a923edb68c1222bc03b1c46003",
-          "lastSyncedAt": "2026-12-01T16:30:02.077Z"
+          "lastSyncedAt": "2026-12-04T16:22:01.921Z"
         }
       ]
     },
