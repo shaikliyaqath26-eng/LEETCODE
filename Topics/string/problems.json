@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-04T16:22:01.921Z",
+  "updatedAt": "2026-12-04T16:22:11.588Z",
   "problems": [
     {
       "frontendId": "20",
@@ -123,7 +123,7 @@
           "filename": "0599-minimum-index-sum-of-two-lists.java",
           "path": "0599-minimum-index-sum-of-two-lists/0599-minimum-index-sum-of-two-lists.java",
           "sha": "bd1f00c0d6e089422daa1a7ab9ae7bed37413529",
-          "lastSyncedAt": "2026-12-01T16:30:20.515Z"
+          "lastSyncedAt": "2026-12-04T16:22:11.588Z"
         }
       ]
     },
