@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-04T16:23:17.161Z",
+  "updatedAt": "2026-12-04T16:24:50.631Z",
   "problems": [
     {
       "frontendId": "35",
@@ -163,7 +163,7 @@
           "filename": "2089-find-target-indices-after-sorting-array.java",
           "path": "2089-find-target-indices-after-sorting-array/2089-find-target-indices-after-sorting-array.java",
           "sha": "7d8c4ca796dab38279b2d28fed91e8c0d31b3edb",
-          "lastSyncedAt": "2026-12-01T16:35:10.215Z"
+          "lastSyncedAt": "2026-12-04T16:24:50.631Z"
         }
       ]
     }
