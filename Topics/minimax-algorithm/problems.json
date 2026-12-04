@@ -5,7 +5,7 @@
     "name": "Minimax",
     "tagId": "35"
   },
-  "updatedAt": "2026-12-01T16:49:21.408Z",
+  "updatedAt": "2026-12-04T16:26:18.545Z",
   "problems": [
     {
       "frontendId": "292",
@@ -43,7 +43,7 @@
           "filename": "0877-stone-game.c",
           "path": "0877-stone-game/0877-stone-game.c",
           "sha": "5c276e9442d73d21a06c53c341fb53fc9577d368",
-          "lastSyncedAt": "2026-12-01T16:37:53.946Z"
+          "lastSyncedAt": "2026-12-04T16:26:18.545Z"
         }
       ]
     }
