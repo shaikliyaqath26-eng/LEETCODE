@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-04T16:24:32.185Z",
+  "updatedAt": "2026-12-04T16:24:34.580Z",
   "problems": [
     {
       "frontendId": "7",
@@ -603,7 +603,7 @@
           "filename": "2520-count-the-digits-that-divide-a-number.java",
           "path": "2520-count-the-digits-that-divide-a-number/2520-count-the-digits-that-divide-a-number.java",
           "sha": "ee9427ff7ed84d954c05c59813e5ad7c43938f53",
-          "lastSyncedAt": "2026-12-01T16:34:39.591Z"
+          "lastSyncedAt": "2026-12-04T16:24:34.580Z"
         }
       ]
     },
