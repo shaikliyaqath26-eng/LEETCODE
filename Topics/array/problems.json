@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-04T16:21:41.166Z",
+  "updatedAt": "2026-12-04T16:21:43.561Z",
   "problems": [
     {
       "frontendId": "1",
@@ -543,7 +543,7 @@
           "filename": "0922-sort-array-by-parity-ii.java",
           "path": "0922-sort-array-by-parity-ii/0922-sort-array-by-parity-ii.java",
           "sha": "2cb55d602ac7bda4110b9ea125843485751d1c70",
-          "lastSyncedAt": "2026-12-01T16:29:28.869Z"
+          "lastSyncedAt": "2026-12-04T16:21:43.561Z"
         }
       ]
     },
