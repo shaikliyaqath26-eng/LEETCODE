@@ -5,7 +5,7 @@
     "name": "Brainteaser",
     "tagId": "32"
   },
-  "updatedAt": "2026-12-04T16:24:17.908Z",
+  "updatedAt": "2026-12-04T16:26:11.821Z",
   "problems": [
     {
       "frontendId": "292",
@@ -63,7 +63,7 @@
           "filename": "2396-strictly-palindromic-number.c",
           "path": "2396-strictly-palindromic-number/2396-strictly-palindromic-number.c",
           "sha": "4134429678070774a3b0fd021a223d3f337d0f4b",
-          "lastSyncedAt": "2026-12-01T16:37:44.531Z"
+          "lastSyncedAt": "2026-12-04T16:26:11.821Z"
         }
       ]
     }
