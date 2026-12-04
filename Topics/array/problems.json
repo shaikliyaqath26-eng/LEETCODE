@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-04T16:23:35.345Z",
+  "updatedAt": "2026-12-04T16:23:39.643Z",
   "problems": [
     {
       "frontendId": "1",
@@ -303,7 +303,7 @@
           "filename": "0414-third-maximum-number.java",
           "path": "0414-third-maximum-number/0414-third-maximum-number.java",
           "sha": "e735cf989be5f5819c3e278fa233468aafaed26c",
-          "lastSyncedAt": "2026-12-01T16:32:54.347Z"
+          "lastSyncedAt": "2026-12-04T16:23:39.643Z"
         }
       ]
     },
