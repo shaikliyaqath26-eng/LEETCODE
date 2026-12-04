@@ -5,7 +5,7 @@
     "name": "Queue",
     "tagId": "34"
   },
-  "updatedAt": "2026-12-01T16:28:52.466Z",
+  "updatedAt": "2026-12-04T16:21:25.893Z",
   "problems": [
     {
       "frontendId": "387",
@@ -23,7 +23,7 @@
           "filename": "0387-first-unique-character-in-a-string.java",
           "path": "0387-first-unique-character-in-a-string/0387-first-unique-character-in-a-string.java",
           "sha": "8d2531cf5439c41500f6466f2361071e103c17e4",
-          "lastSyncedAt": "2026-12-01T16:28:52.466Z"
+          "lastSyncedAt": "2026-12-04T16:21:25.893Z"
         }
       ]
     }
