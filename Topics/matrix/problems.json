@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-01T16:31:52.380Z",
+  "updatedAt": "2026-12-04T16:23:03.011Z",
   "problems": [
     {
       "frontendId": "1351",
@@ -23,7 +23,7 @@
           "filename": "1351-count-negative-numbers-in-a-sorted-matrix.java",
           "path": "1351-count-negative-numbers-in-a-sorted-matrix/1351-count-negative-numbers-in-a-sorted-matrix.java",
           "sha": "0accd478912599b4524b0c99f5faa83742f4ccd4",
-          "lastSyncedAt": "2026-12-01T16:31:52.380Z"
+          "lastSyncedAt": "2026-12-04T16:23:03.011Z"
         }
       ]
     }
