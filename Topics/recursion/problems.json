@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-04T16:25:17.759Z",
+  "updatedAt": "2026-12-04T16:25:22.880Z",
   "problems": [
     {
       "frontendId": "206",
@@ -63,7 +63,7 @@
           "filename": "0326-power-of-three.c",
           "path": "0326-power-of-three/0326-power-of-three.c",
           "sha": "c54bf53d9d3b9e909ca6707121a635de29dbe8ab",
-          "lastSyncedAt": "2026-12-01T16:36:13.777Z"
+          "lastSyncedAt": "2026-12-04T16:25:22.880Z"
         }
       ]
     },
