@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-04T16:32:19.518Z",
+  "updatedAt": "2026-12-04T16:32:33.255Z",
   "problems": [
     {
       "frontendId": "7",
@@ -663,7 +663,7 @@
           "filename": "3360-stone-removal-game.java",
           "path": "3360-stone-removal-game/3360-stone-removal-game.java",
           "sha": "5642adbb289770d94ee6cd45f0603b742e3de11e",
-          "lastSyncedAt": "2026-12-04T16:21:19.833Z"
+          "lastSyncedAt": "2026-12-04T16:32:33.255Z"
         }
       ]
     },
