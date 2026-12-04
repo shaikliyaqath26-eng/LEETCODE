@@ -5,7 +5,7 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2026-12-01T16:51:59.287Z",
+  "updatedAt": "2026-12-04T16:22:17.223Z",
   "problems": [
     {
       "frontendId": "506",
@@ -43,7 +43,7 @@
           "filename": "1464-maximum-product-of-two-elements-in-an-array.java",
           "path": "1464-maximum-product-of-two-elements-in-an-array/1464-maximum-product-of-two-elements-in-an-array.java",
           "sha": "8957d1005829a125fdd36410dc10e683086818ad",
-          "lastSyncedAt": "2026-12-01T16:30:30.545Z"
+          "lastSyncedAt": "2026-12-04T16:22:17.223Z"
         }
       ]
     },
