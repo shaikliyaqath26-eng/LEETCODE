@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-04T16:27:41.673Z",
+  "updatedAt": "2026-12-04T16:27:47.375Z",
   "problems": [
     {
       "frontendId": "1",
@@ -703,7 +703,7 @@
           "filename": "1470-shuffle-the-array.c",
           "path": "1470-shuffle-the-array/1470-shuffle-the-array.c",
           "sha": "a6c503742814faffffde2cb28f9a2bd915de0952",
-          "lastSyncedAt": "2026-12-01T16:50:12.892Z"
+          "lastSyncedAt": "2026-12-04T16:27:47.375Z"
         }
       ]
     },
