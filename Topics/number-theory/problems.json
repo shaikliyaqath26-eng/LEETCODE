@@ -5,7 +5,7 @@
     "name": "Number Theory",
     "tagId": "61067"
   },
-  "updatedAt": "2026-12-04T16:24:06.775Z",
+  "updatedAt": "2026-12-04T16:24:57.378Z",
   "problems": [
     {
       "frontendId": "258",
@@ -63,7 +63,7 @@
           "filename": "2427-number-of-common-factors.java",
           "path": "2427-number-of-common-factors/2427-number-of-common-factors.java",
           "sha": "927624f068dcfe7bcea243c0c96d52ca8a3c118b",
-          "lastSyncedAt": "2026-12-01T16:35:23.399Z"
+          "lastSyncedAt": "2026-12-04T16:24:57.378Z"
         }
       ]
     }
