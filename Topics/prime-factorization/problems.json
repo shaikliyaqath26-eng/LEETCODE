@@ -5,7 +5,7 @@
     "name": "Prime Factorization",
     "tagId": "79701"
   },
-  "updatedAt": "2026-12-01T16:33:50.250Z",
+  "updatedAt": "2026-12-04T16:24:06.775Z",
   "problems": [
     {
       "frontendId": "1952",
@@ -23,7 +23,7 @@
           "filename": "1952-three-divisors.java",
           "path": "1952-three-divisors/1952-three-divisors.java",
           "sha": "9ec36d71261c72069d5f64a0a618b0d5e4578610",
-          "lastSyncedAt": "2026-12-01T16:33:50.250Z"
+          "lastSyncedAt": "2026-12-04T16:24:06.775Z"
         }
       ]
     }
