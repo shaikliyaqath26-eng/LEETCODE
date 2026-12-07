@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-07T11:15:58.463Z",
+  "updatedAt": "2026-12-07T11:16:09.527Z",
   "problems": [
     {
       "frontendId": "1",
@@ -843,7 +843,7 @@
           "filename": "1848-minimum-distance-to-the-target-element.java",
           "path": "1848-minimum-distance-to-the-target-element/1848-minimum-distance-to-the-target-element.java",
           "sha": "564bed4020f40800b0cabed90e31fb20c840aa69",
-          "lastSyncedAt": "2026-12-04T16:32:36.863Z"
+          "lastSyncedAt": "2026-12-07T11:16:09.527Z"
         }
       ]
     },
