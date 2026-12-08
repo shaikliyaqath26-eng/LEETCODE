@@ -5,7 +5,7 @@
     "name": "Boyer–Moore Majority Vote Algorithm",
     "tagId": "122032"
   },
-  "updatedAt": "2026-12-01T16:53:40.450Z",
+  "updatedAt": "2026-12-08T13:18:03.844Z",
   "problems": [
     {
       "frontendId": "169",
@@ -24,6 +24,14 @@
           "path": "0169-majority-element/0169-majority-element.c",
           "sha": "dfdb0731a6aa65d85089a933fac0beb07578f471",
           "lastSyncedAt": "2026-12-01T16:53:40.450Z"
+        },
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0169-majority-element.java",
+          "path": "0169-majority-element/0169-majority-element.java",
+          "sha": "788e59274dca1ab0148cf7136834b23b4c52b48e",
+          "lastSyncedAt": "2026-12-08T13:18:03.844Z"
         }
       ]
     }
