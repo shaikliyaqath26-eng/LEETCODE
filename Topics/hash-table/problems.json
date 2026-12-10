@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-10T11:09:45.733Z",
+  "updatedAt": "2026-12-10T11:10:00.423Z",
   "problems": [
     {
       "frontendId": "1",
@@ -151,7 +151,7 @@
           "filename": "0229-majority-element-ii.java",
           "path": "0229-majority-element-ii/0229-majority-element-ii.java",
           "sha": "5f56f0317dccb44b1f4a61a66743b0856a28159d",
-          "lastSyncedAt": "2026-12-09T11:13:14.206Z"
+          "lastSyncedAt": "2026-12-10T11:10:00.423Z"
         }
       ]
     },
