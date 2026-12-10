@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-07T11:16:12.619Z",
+  "updatedAt": "2026-12-10T11:08:15.692Z",
   "problems": [
     {
       "frontendId": "20",
@@ -104,6 +104,26 @@
           "path": "0412-fizz-buzz/0412-fizz-buzz.java",
           "sha": "b6a9fffb4432e9cbec03dbf5ff63334be805f97a",
           "lastSyncedAt": "2026-12-04T16:24:37.444Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "451",
+      "title": "Sort Characters By Frequency",
+      "slug": "sort-characters-by-frequency",
+      "problemName": "0451-sort-characters-by-frequency",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-characters-by-frequency/",
+      "folderPath": "0451-sort-characters-by-frequency/",
+      "readmePath": "0451-sort-characters-by-frequency/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0451-sort-characters-by-frequency.java",
+          "path": "0451-sort-characters-by-frequency/0451-sort-characters-by-frequency.java",
+          "sha": "6de932fc88bab71271241a7562daae2b3c9d3af6",
+          "lastSyncedAt": "2026-12-10T11:08:15.692Z"
         }
       ]
     },
