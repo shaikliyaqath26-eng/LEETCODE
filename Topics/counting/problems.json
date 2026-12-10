@@ -5,7 +5,7 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-12-09T11:13:14.206Z",
+  "updatedAt": "2026-12-10T11:08:15.692Z",
   "problems": [
     {
       "frontendId": "169",
@@ -92,6 +92,26 @@
           "path": "0387-first-unique-character-in-a-string/0387-first-unique-character-in-a-string.java",
           "sha": "8d2531cf5439c41500f6466f2361071e103c17e4",
           "lastSyncedAt": "2026-12-04T16:32:39.394Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "451",
+      "title": "Sort Characters By Frequency",
+      "slug": "sort-characters-by-frequency",
+      "problemName": "0451-sort-characters-by-frequency",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-characters-by-frequency/",
+      "folderPath": "0451-sort-characters-by-frequency/",
+      "readmePath": "0451-sort-characters-by-frequency/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0451-sort-characters-by-frequency.java",
+          "path": "0451-sort-characters-by-frequency/0451-sort-characters-by-frequency.java",
+          "sha": "6de932fc88bab71271241a7562daae2b3c9d3af6",
+          "lastSyncedAt": "2026-12-10T11:08:15.692Z"
         }
       ]
     },
