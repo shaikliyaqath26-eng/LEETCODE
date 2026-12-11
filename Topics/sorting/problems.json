@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-10T11:10:31.575Z",
+  "updatedAt": "2026-12-11T11:38:28.488Z",
   "problems": [
     {
       "frontendId": "88",
@@ -332,6 +332,26 @@
           "path": "1464-maximum-product-of-two-elements-in-an-array/1464-maximum-product-of-two-elements-in-an-array.java",
           "sha": "8957d1005829a125fdd36410dc10e683086818ad",
           "lastSyncedAt": "2026-12-04T16:22:17.223Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1636",
+      "title": "Sort Array by Increasing Frequency",
+      "slug": "sort-array-by-increasing-frequency",
+      "problemName": "1636-sort-array-by-increasing-frequency",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-array-by-increasing-frequency/",
+      "folderPath": "1636-sort-array-by-increasing-frequency/",
+      "readmePath": "1636-sort-array-by-increasing-frequency/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1636-sort-array-by-increasing-frequency.java",
+          "path": "1636-sort-array-by-increasing-frequency/1636-sort-array-by-increasing-frequency.java",
+          "sha": "efabe72aa1a44c33f3268dac1ac5510439f8ca5c",
+          "lastSyncedAt": "2026-12-11T11:38:28.488Z"
         }
       ]
     },
