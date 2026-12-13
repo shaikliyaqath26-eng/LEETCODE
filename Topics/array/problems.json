@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-12T05:23:25.395Z",
+  "updatedAt": "2026-12-13T13:45:11.590Z",
   "problems": [
     {
       "frontendId": "1",
@@ -372,6 +372,26 @@
           "path": "0448-find-all-numbers-disappeared-in-an-array/0448-find-all-numbers-disappeared-in-an-array.java",
           "sha": "3b93457a35282a4353b0ba434f7d1aea0e988f1d",
           "lastSyncedAt": "2026-12-04T16:22:58.607Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "485",
+      "title": "Max Consecutive Ones",
+      "slug": "max-consecutive-ones",
+      "problemName": "0485-max-consecutive-ones",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/max-consecutive-ones/",
+      "folderPath": "0485-max-consecutive-ones/",
+      "readmePath": "0485-max-consecutive-ones/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0485-max-consecutive-ones.java",
+          "path": "0485-max-consecutive-ones/0485-max-consecutive-ones.java",
+          "sha": "12fe27ddd88788d2f44469e071217d9f793a9bd1",
+          "lastSyncedAt": "2026-12-13T13:45:11.590Z"
         }
       ]
     },
