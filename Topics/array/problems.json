@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-13T13:45:11.590Z",
+  "updatedAt": "2026-12-14T11:28:09.970Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1012,6 +1012,26 @@
           "path": "2404-most-frequent-even-element/2404-most-frequent-even-element.java",
           "sha": "b9dfd634d1dafd5629b560faac6d8565317cea4a",
           "lastSyncedAt": "2026-12-10T11:10:24.818Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2644",
+      "title": "Find the Maximum Divisibility Score",
+      "slug": "find-the-maximum-divisibility-score",
+      "problemName": "2644-find-the-maximum-divisibility-score",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-maximum-divisibility-score/",
+      "folderPath": "2644-find-the-maximum-divisibility-score/",
+      "readmePath": "2644-find-the-maximum-divisibility-score/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2644-find-the-maximum-divisibility-score.java",
+          "path": "2644-find-the-maximum-divisibility-score/2644-find-the-maximum-divisibility-score.java",
+          "sha": "6abd953229bf315a4903aaba2002c26f1d4e280e",
+          "lastSyncedAt": "2026-12-14T11:28:09.970Z"
         }
       ]
     },
