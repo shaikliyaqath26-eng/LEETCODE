@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-07T11:16:04.804Z",
+  "updatedAt": "2026-12-15T11:07:51.663Z",
   "problems": [
     {
       "frontendId": "7",
@@ -704,6 +704,26 @@
           "path": "3622-check-divisibility-by-digit-sum-and-product/3622-check-divisibility-by-digit-sum-and-product.c",
           "sha": "80906c17fe30c1a9e7571b847680a69a3bfa4960",
           "lastSyncedAt": "2026-12-01T16:54:02.448Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3663",
+      "title": "Find The Least Frequent Digit",
+      "slug": "find-the-least-frequent-digit",
+      "problemName": "3663-find-the-least-frequent-digit",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-least-frequent-digit/",
+      "folderPath": "3663-find-the-least-frequent-digit/",
+      "readmePath": "3663-find-the-least-frequent-digit/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3663-find-the-least-frequent-digit.java",
+          "path": "3663-find-the-least-frequent-digit/3663-find-the-least-frequent-digit.java",
+          "sha": "f56aa33c04653906b918c0560586abebcf4a4eac",
+          "lastSyncedAt": "2026-12-15T11:07:51.663Z"
         }
       ]
     },
