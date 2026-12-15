@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-12T05:23:25.395Z",
+  "updatedAt": "2026-12-15T11:07:51.663Z",
   "problems": [
     {
       "frontendId": "1",
@@ -512,6 +512,26 @@
           "path": "3507-minimum-pair-removal-to-sort-array-i/3507-minimum-pair-removal-to-sort-array-i.c",
           "sha": "0705a992be35ae0ecb5c02a8dad090b67c6e51e8",
           "lastSyncedAt": "2026-12-01T16:51:59.287Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3663",
+      "title": "Find The Least Frequent Digit",
+      "slug": "find-the-least-frequent-digit",
+      "problemName": "3663-find-the-least-frequent-digit",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-least-frequent-digit/",
+      "folderPath": "3663-find-the-least-frequent-digit/",
+      "readmePath": "3663-find-the-least-frequent-digit/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3663-find-the-least-frequent-digit.java",
+          "path": "3663-find-the-least-frequent-digit/3663-find-the-least-frequent-digit.java",
+          "sha": "f56aa33c04653906b918c0560586abebcf4a4eac",
+          "lastSyncedAt": "2026-12-15T11:07:51.663Z"
         }
       ]
     },
