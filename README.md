@@ -6,20 +6,16 @@ My daily Leetcode problem-solving journey.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 112 | 99 | 13 | 0 |
+| 116 | 103 | 13 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 4 days | 97 days | 111 |
+| 8 days | 97 days | 115 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-28 | 1 |
-| 2026-11-29 | 1 |
-| 2026-11-30 | 1 |
-| 2026-12-01 | 1 |
 | 2026-12-02 | 1 |
 | 2026-12-03 | 1 |
 | 2026-12-04 | 1 |
@@ -30,19 +26,23 @@ My daily Leetcode problem-solving journey.
 | 2026-12-10 | 1 |
 | 2026-12-11 | 1 |
 | 2026-12-12 | 1 |
+| 2026-12-13 | 1 |
+| 2026-12-14 | 1 |
+| 2026-12-15 | 1 |
+| 2026-12-16 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 61 | 54% |
-| Math | 41 | 37% |
-| Hash Table | 26 | 23% |
-| Two Pointers | 19 | 17% |
+| Array | 64 | 55% |
+| Math | 42 | 36% |
+| Hash Table | 27 | 23% |
+| Two Pointers | 20 | 17% |
 | Sorting | 18 | 16% |
-| String | 16 | 14% |
-| Simulation | 11 | 10% |
-| Counting | 9 | 8% |
+| String | 17 | 15% |
+| Simulation | 11 | 9% |
+| Counting | 10 | 9% |
 | Binary Search | 8 | 7% |
 | Linked List | 8 | 7% |
 
@@ -50,7 +50,7 @@ My daily Leetcode problem-solving journey.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 61 |
+| [Array](Topics/array/) | 64 |
 | [Binary Search](Topics/binary-search/) | 8 |
 | [Binary Tree](Topics/binary-tree/) | 3 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 6 |
@@ -61,7 +61,7 @@ My daily Leetcode problem-solving journey.
 | [Breadth-First Search](Topics/breadth-first-search/) | 3 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Bucket Sort](Topics/bucket-sort/) | 2 |
-| [Counting](Topics/counting/) | 9 |
+| [Counting](Topics/counting/) | 10 |
 | [Counting Sort](Topics/counting-sort/) | 1 |
 | [Depth-First Search](Topics/depth-first-search/) | 3 |
 | [Design](Topics/design/) | 1 |
@@ -76,12 +76,12 @@ My daily Leetcode problem-solving journey.
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 2 |
 | [Hash Function](Topics/hash-function/) | 1 |
-| [Hash Table](Topics/hash-table/) | 26 |
+| [Hash Table](Topics/hash-table/) | 27 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 5 |
 | [Impartial Game](Topics/impartial-game/) | 2 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 8 |
-| [Math](Topics/math/) | 41 |
+| [Math](Topics/math/) | 42 |
 | [Matrix](Topics/matrix/) | 1 |
 | [Memoization](Topics/memoization/) | 2 |
 | [Minimax](Topics/minimax-algorithm/) | 2 |
@@ -100,10 +100,10 @@ My daily Leetcode problem-solving journey.
 | [Simulation](Topics/simulation/) | 11 |
 | [Sorting](Topics/sorting/) | 18 |
 | [Stack](Topics/stack/) | 5 |
-| [String](Topics/string/) | 16 |
+| [String](Topics/string/) | 17 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tree](Topics/tree/) | 3 |
-| [Two Pointers](Topics/two-pointers/) | 19 |
+| [Two Pointers](Topics/two-pointers/) | 20 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 | [Zero-Sum Game](Topics/zero-sum-game/) | 1 |
 <!---LeetHub Summary End-->
