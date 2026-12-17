@@ -6,17 +6,16 @@ My daily Leetcode problem-solving journey.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 116 | 103 | 13 | 0 |
+| 117 | 104 | 13 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 8 days | 97 days | 115 |
+| 9 days | 97 days | 116 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-02 | 1 |
 | 2026-12-03 | 1 |
 | 2026-12-04 | 1 |
 | 2026-12-05 | 1 |
@@ -30,6 +29,7 @@ My daily Leetcode problem-solving journey.
 | 2026-12-14 | 1 |
 | 2026-12-15 | 1 |
 | 2026-12-16 | 1 |
+| 2026-12-17 | 1 |
 
 ## Top Tags
 
@@ -38,9 +38,9 @@ My daily Leetcode problem-solving journey.
 | Array | 64 | 55% |
 | Math | 42 | 36% |
 | Hash Table | 27 | 23% |
-| Two Pointers | 20 | 17% |
-| Sorting | 18 | 16% |
-| String | 17 | 15% |
+| Two Pointers | 21 | 18% |
+| Sorting | 18 | 15% |
+| String | 18 | 15% |
 | Simulation | 11 | 9% |
 | Counting | 10 | 9% |
 | Binary Search | 8 | 7% |
@@ -100,10 +100,10 @@ My daily Leetcode problem-solving journey.
 | [Simulation](Topics/simulation/) | 11 |
 | [Sorting](Topics/sorting/) | 18 |
 | [Stack](Topics/stack/) | 5 |
-| [String](Topics/string/) | 17 |
+| [String](Topics/string/) | 18 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tree](Topics/tree/) | 3 |
-| [Two Pointers](Topics/two-pointers/) | 20 |
+| [Two Pointers](Topics/two-pointers/) | 21 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 | [Zero-Sum Game](Topics/zero-sum-game/) | 1 |
 <!---LeetHub Summary End-->
