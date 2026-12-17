@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-16T10:55:51.337Z",
+  "updatedAt": "2026-12-17T11:35:00.266Z",
   "problems": [
     {
       "frontendId": "11",
@@ -244,6 +244,26 @@
           "path": "0287-find-the-duplicate-number/0287-find-the-duplicate-number.java",
           "sha": "375f9a9d376182bfbdbd8b81a8c0e2fb7bffb171",
           "lastSyncedAt": "2026-12-07T11:15:01.433Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "344",
+      "title": "Reverse String",
+      "slug": "reverse-string",
+      "problemName": "0344-reverse-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-string/",
+      "folderPath": "0344-reverse-string/",
+      "readmePath": "0344-reverse-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0344-reverse-string.java",
+          "path": "0344-reverse-string/0344-reverse-string.java",
+          "sha": "d38b23eac6a7d92758d9a2efde7d5060d58faa7b",
+          "lastSyncedAt": "2026-12-17T11:35:00.266Z"
         }
       ]
     },
