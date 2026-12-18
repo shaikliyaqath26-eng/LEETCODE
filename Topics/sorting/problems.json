@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-11T11:38:28.488Z",
+  "updatedAt": "2026-12-18T16:09:21.702Z",
   "problems": [
     {
       "frontendId": "88",
@@ -372,6 +372,26 @@
           "path": "2089-find-target-indices-after-sorting-array/2089-find-target-indices-after-sorting-array.java",
           "sha": "7d8c4ca796dab38279b2d28fed91e8c0d31b3edb",
           "lastSyncedAt": "2026-12-04T16:24:50.631Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2974",
+      "title": "Minimum Number Game",
+      "slug": "minimum-number-game",
+      "problemName": "2974-minimum-number-game",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-number-game/",
+      "folderPath": "2974-minimum-number-game/",
+      "readmePath": "2974-minimum-number-game/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2974-minimum-number-game.java",
+          "path": "2974-minimum-number-game/2974-minimum-number-game.java",
+          "sha": "849a1c19ad0f5baab52e0dab1b4a30fc6b49065e",
+          "lastSyncedAt": "2026-12-18T16:09:21.702Z"
         }
       ]
     }
