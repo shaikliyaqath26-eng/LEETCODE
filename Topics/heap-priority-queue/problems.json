@@ -5,7 +5,7 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2026-12-10T11:10:31.575Z",
+  "updatedAt": "2026-12-18T16:09:21.702Z",
   "problems": [
     {
       "frontendId": "347",
@@ -84,6 +84,26 @@
           "path": "1464-maximum-product-of-two-elements-in-an-array/1464-maximum-product-of-two-elements-in-an-array.java",
           "sha": "8957d1005829a125fdd36410dc10e683086818ad",
           "lastSyncedAt": "2026-12-04T16:22:17.223Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2974",
+      "title": "Minimum Number Game",
+      "slug": "minimum-number-game",
+      "problemName": "2974-minimum-number-game",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-number-game/",
+      "folderPath": "2974-minimum-number-game/",
+      "readmePath": "2974-minimum-number-game/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2974-minimum-number-game.java",
+          "path": "2974-minimum-number-game/2974-minimum-number-game.java",
+          "sha": "849a1c19ad0f5baab52e0dab1b4a30fc6b49065e",
+          "lastSyncedAt": "2026-12-18T16:09:21.702Z"
         }
       ]
     },
