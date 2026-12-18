@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-07T11:16:04.804Z",
+  "updatedAt": "2026-12-18T16:09:21.702Z",
   "problems": [
     {
       "frontendId": "258",
@@ -104,6 +104,26 @@
           "path": "2011-final-value-of-variable-after-performing-operations/2011-final-value-of-variable-after-performing-operations.java",
           "sha": "3b77bf1efce4aeb9b9926048c4c35e57857d2add",
           "lastSyncedAt": "2026-12-07T11:15:36.184Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2974",
+      "title": "Minimum Number Game",
+      "slug": "minimum-number-game",
+      "problemName": "2974-minimum-number-game",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-number-game/",
+      "folderPath": "2974-minimum-number-game/",
+      "readmePath": "2974-minimum-number-game/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2974-minimum-number-game.java",
+          "path": "2974-minimum-number-game/2974-minimum-number-game.java",
+          "sha": "849a1c19ad0f5baab52e0dab1b4a30fc6b49065e",
+          "lastSyncedAt": "2026-12-18T16:09:21.702Z"
         }
       ]
     },
