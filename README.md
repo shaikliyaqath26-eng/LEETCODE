@@ -6,7 +6,7 @@ My daily Leetcode problem-solving journey.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 118 | 105 | 13 | 0 |
+| 119 | 106 | 13 | 0 |
 
 ## Activity
 
@@ -29,19 +29,19 @@ My daily Leetcode problem-solving journey.
 | 2026-12-15 | 1 |
 | 2026-12-16 | 1 |
 | 2026-12-17 | 1 |
-| 2026-12-18 | 1 |
+| 2026-12-18 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 64 | 54% |
-| Math | 42 | 36% |
+| Array | 65 | 55% |
+| Math | 42 | 35% |
 | Hash Table | 27 | 23% |
-| Two Pointers | 22 | 19% |
+| Two Pointers | 22 | 18% |
+| Sorting | 19 | 16% |
 | String | 19 | 16% |
-| Sorting | 18 | 15% |
-| Simulation | 11 | 9% |
+| Simulation | 12 | 10% |
 | Counting | 10 | 8% |
 | Binary Search | 8 | 7% |
 | Linked List | 8 | 7% |
@@ -50,7 +50,7 @@ My daily Leetcode problem-solving journey.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 64 |
+| [Array](Topics/array/) | 65 |
 | [Binary Search](Topics/binary-search/) | 8 |
 | [Binary Tree](Topics/binary-tree/) | 3 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 6 |
@@ -77,7 +77,7 @@ My daily Leetcode problem-solving journey.
 | [Greedy](Topics/greedy/) | 2 |
 | [Hash Function](Topics/hash-function/) | 1 |
 | [Hash Table](Topics/hash-table/) | 27 |
-| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 5 |
+| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
 | [Impartial Game](Topics/impartial-game/) | 2 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 8 |
@@ -97,8 +97,8 @@ My daily Leetcode problem-solving journey.
 | [Quickselect](Topics/quickselect/) | 1 |
 | [Recursion](Topics/recursion/) | 5 |
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
-| [Simulation](Topics/simulation/) | 11 |
-| [Sorting](Topics/sorting/) | 18 |
+| [Simulation](Topics/simulation/) | 12 |
+| [Sorting](Topics/sorting/) | 19 |
 | [Stack](Topics/stack/) | 5 |
 | [String](Topics/string/) | 19 |
 | [String Matching](Topics/string-matching/) | 1 |
