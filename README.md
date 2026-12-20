@@ -6,17 +6,16 @@ My daily Leetcode problem-solving journey.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 120 | 107 | 13 | 0 |
+| 121 | 108 | 13 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 11 days | 97 days | 118 |
+| 12 days | 97 days | 119 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-05 | 1 |
 | 2026-12-06 | 1 |
 | 2026-12-07 | 1 |
 | 2026-12-09 | 1 |
@@ -30,6 +29,7 @@ My daily Leetcode problem-solving journey.
 | 2026-12-17 | 1 |
 | 2026-12-18 | 2 |
 | 2026-12-19 | 1 |
+| 2026-12-20 | 1 |
 
 ## Top Tags
 
@@ -37,10 +37,10 @@ My daily Leetcode problem-solving journey.
 | --- | ---: | ---: |
 | Array | 65 | 54% |
 | Math | 42 | 35% |
-| Hash Table | 28 | 23% |
+| Hash Table | 29 | 24% |
 | Two Pointers | 22 | 18% |
-| String | 20 | 17% |
-| Sorting | 19 | 16% |
+| String | 21 | 17% |
+| Sorting | 20 | 17% |
 | Simulation | 12 | 10% |
 | Counting | 10 | 8% |
 | Binary Search | 8 | 7% |
@@ -76,7 +76,7 @@ My daily Leetcode problem-solving journey.
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 2 |
 | [Hash Function](Topics/hash-function/) | 1 |
-| [Hash Table](Topics/hash-table/) | 28 |
+| [Hash Table](Topics/hash-table/) | 29 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
 | [Impartial Game](Topics/impartial-game/) | 2 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
@@ -98,9 +98,9 @@ My daily Leetcode problem-solving journey.
 | [Recursion](Topics/recursion/) | 5 |
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
 | [Simulation](Topics/simulation/) | 12 |
-| [Sorting](Topics/sorting/) | 19 |
+| [Sorting](Topics/sorting/) | 20 |
 | [Stack](Topics/stack/) | 5 |
-| [String](Topics/string/) | 20 |
+| [String](Topics/string/) | 21 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tree](Topics/tree/) | 3 |
 | [Two Pointers](Topics/two-pointers/) | 22 |
