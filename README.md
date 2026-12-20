@@ -6,7 +6,7 @@ My daily Leetcode problem-solving journey.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 121 | 108 | 13 | 0 |
+| 122 | 108 | 14 | 0 |
 
 ## Activity
 
@@ -29,18 +29,18 @@ My daily Leetcode problem-solving journey.
 | 2026-12-17 | 1 |
 | 2026-12-18 | 2 |
 | 2026-12-19 | 1 |
-| 2026-12-20 | 1 |
+| 2026-12-20 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 65 | 54% |
-| Math | 42 | 35% |
+| Array | 66 | 54% |
+| Math | 42 | 34% |
 | Hash Table | 29 | 24% |
 | Two Pointers | 22 | 18% |
 | String | 21 | 17% |
-| Sorting | 20 | 17% |
+| Sorting | 20 | 16% |
 | Simulation | 12 | 10% |
 | Counting | 10 | 8% |
 | Binary Search | 8 | 7% |
@@ -50,10 +50,10 @@ My daily Leetcode problem-solving journey.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 65 |
+| [Array](Topics/array/) | 66 |
 | [Binary Search](Topics/binary-search/) | 8 |
 | [Binary Tree](Topics/binary-tree/) | 3 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 6 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 7 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 2 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 3 |
