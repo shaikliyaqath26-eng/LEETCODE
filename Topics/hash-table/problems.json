@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-19T11:03:42.030Z",
+  "updatedAt": "2026-12-20T04:35:19.285Z",
   "problems": [
     {
       "frontendId": "1",
@@ -152,6 +152,26 @@
           "path": "0229-majority-element-ii/0229-majority-element-ii.java",
           "sha": "5f56f0317dccb44b1f4a61a66743b0856a28159d",
           "lastSyncedAt": "2026-12-10T11:10:00.423Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "242",
+      "title": "Valid Anagram",
+      "slug": "valid-anagram",
+      "problemName": "0242-valid-anagram",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-anagram/",
+      "folderPath": "0242-valid-anagram/",
+      "readmePath": "0242-valid-anagram/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0242-valid-anagram.java",
+          "path": "0242-valid-anagram/0242-valid-anagram.java",
+          "sha": "266715fe141621dd46492c11843f3d2d42ba3703",
+          "lastSyncedAt": "2026-12-20T04:35:19.285Z"
         }
       ]
     },
