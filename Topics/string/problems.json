@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-21T11:37:31.899Z",
+  "updatedAt": "2026-12-21T15:14:50.502Z",
   "problems": [
     {
       "frontendId": "20",
@@ -384,6 +384,26 @@
           "path": "2124-check-if-all-as-appears-before-all-bs/2124-check-if-all-as-appears-before-all-bs.java",
           "sha": "e37dcbb5fc5e2c2f9996a822411f5e93aa0425ab",
           "lastSyncedAt": "2026-12-04T16:32:52.382Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2942",
+      "title": "Find Words Containing Character",
+      "slug": "find-words-containing-character",
+      "problemName": "2942-find-words-containing-character",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-words-containing-character/",
+      "folderPath": "2942-find-words-containing-character/",
+      "readmePath": "2942-find-words-containing-character/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2942-find-words-containing-character.java",
+          "path": "2942-find-words-containing-character/2942-find-words-containing-character.java",
+          "sha": "106d4886933669c703858d43d586420c85695071",
+          "lastSyncedAt": "2026-12-21T15:14:50.502Z"
         }
       ]
     },
