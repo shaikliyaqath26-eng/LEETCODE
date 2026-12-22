@@ -6,17 +6,16 @@ My daily Leetcode problem-solving journey.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 124 | 110 | 14 | 0 |
+| 125 | 111 | 14 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 13 days | 97 days | 120 |
+| 14 days | 97 days | 121 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-07 | 1 |
 | 2026-12-09 | 1 |
 | 2026-12-10 | 1 |
 | 2026-12-11 | 1 |
@@ -30,6 +29,7 @@ My daily Leetcode problem-solving journey.
 | 2026-12-19 | 1 |
 | 2026-12-20 | 2 |
 | 2026-12-21 | 2 |
+| 2026-12-22 | 1 |
 
 ## Top Tags
 
@@ -37,12 +37,12 @@ My daily Leetcode problem-solving journey.
 | --- | ---: | ---: |
 | Array | 67 | 54% |
 | Math | 42 | 34% |
-| Hash Table | 29 | 23% |
-| String | 23 | 19% |
-| Two Pointers | 23 | 19% |
-| Sorting | 20 | 16% |
+| Hash Table | 30 | 24% |
+| String | 24 | 19% |
+| Two Pointers | 23 | 18% |
+| Sorting | 21 | 17% |
 | Simulation | 12 | 10% |
-| Counting | 10 | 8% |
+| Counting | 11 | 9% |
 | Binary Search | 8 | 6% |
 | Linked List | 8 | 6% |
 
@@ -61,7 +61,7 @@ My daily Leetcode problem-solving journey.
 | [Breadth-First Search](Topics/breadth-first-search/) | 3 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Bucket Sort](Topics/bucket-sort/) | 2 |
-| [Counting](Topics/counting/) | 10 |
+| [Counting](Topics/counting/) | 11 |
 | [Counting Sort](Topics/counting-sort/) | 1 |
 | [Depth-First Search](Topics/depth-first-search/) | 3 |
 | [Design](Topics/design/) | 1 |
@@ -74,9 +74,9 @@ My daily Leetcode problem-solving journey.
 | [Game Theory](Topics/game-theory/) | 3 |
 | [Geometry](Topics/geometry/) | 1 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
-| [Greedy](Topics/greedy/) | 2 |
+| [Greedy](Topics/greedy/) | 3 |
 | [Hash Function](Topics/hash-function/) | 1 |
-| [Hash Table](Topics/hash-table/) | 29 |
+| [Hash Table](Topics/hash-table/) | 30 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
 | [Impartial Game](Topics/impartial-game/) | 2 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
@@ -98,9 +98,9 @@ My daily Leetcode problem-solving journey.
 | [Recursion](Topics/recursion/) | 5 |
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
 | [Simulation](Topics/simulation/) | 12 |
-| [Sorting](Topics/sorting/) | 20 |
+| [Sorting](Topics/sorting/) | 21 |
 | [Stack](Topics/stack/) | 5 |
-| [String](Topics/string/) | 23 |
+| [String](Topics/string/) | 24 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tree](Topics/tree/) | 3 |
 | [Two Pointers](Topics/two-pointers/) | 23 |
