@@ -6,7 +6,7 @@ My daily Leetcode problem-solving journey.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 126 | 112 | 14 | 0 |
+| 127 | 112 | 15 | 0 |
 
 ## Activity
 
@@ -29,19 +29,19 @@ My daily Leetcode problem-solving journey.
 | 2026-12-20 | 2 |
 | 2026-12-21 | 2 |
 | 2026-12-22 | 1 |
-| 2026-12-23 | 1 |
+| 2026-12-23 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 67 | 53% |
-| Math | 42 | 33% |
+| Array | 68 | 54% |
+| Math | 43 | 34% |
 | Hash Table | 30 | 24% |
 | String | 25 | 20% |
 | Two Pointers | 23 | 18% |
 | Sorting | 21 | 17% |
-| Simulation | 12 | 10% |
+| Simulation | 12 | 9% |
 | Counting | 11 | 9% |
 | Binary Search | 8 | 6% |
 | Linked List | 8 | 6% |
@@ -50,7 +50,7 @@ My daily Leetcode problem-solving journey.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 67 |
+| [Array](Topics/array/) | 68 |
 | [Binary Search](Topics/binary-search/) | 8 |
 | [Binary Tree](Topics/binary-tree/) | 3 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 7 |
@@ -81,7 +81,7 @@ My daily Leetcode problem-solving journey.
 | [Impartial Game](Topics/impartial-game/) | 2 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 8 |
-| [Math](Topics/math/) | 42 |
+| [Math](Topics/math/) | 43 |
 | [Matrix](Topics/matrix/) | 1 |
 | [Memoization](Topics/memoization/) | 2 |
 | [Minimax](Topics/minimax-algorithm/) | 2 |
