@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-22T11:21:19.154Z",
+  "updatedAt": "2026-12-23T05:38:56.195Z",
   "problems": [
     {
       "frontendId": "20",
@@ -224,6 +224,26 @@
           "path": "0599-minimum-index-sum-of-two-lists/0599-minimum-index-sum-of-two-lists.java",
           "sha": "bd1f00c0d6e089422daa1a7ab9ae7bed37413529",
           "lastSyncedAt": "2026-12-04T16:22:11.588Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "709",
+      "title": "To Lower Case",
+      "slug": "to-lower-case",
+      "problemName": "0709-to-lower-case",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/to-lower-case/",
+      "folderPath": "0709-to-lower-case/",
+      "readmePath": "0709-to-lower-case/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0709-to-lower-case.java",
+          "path": "0709-to-lower-case/0709-to-lower-case.java",
+          "sha": "5185b5e073c762d06b107a1e8284a3b00dba1977",
+          "lastSyncedAt": "2026-12-23T05:38:56.195Z"
         }
       ]
     },
