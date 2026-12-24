@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-23T05:38:56.195Z",
+  "updatedAt": "2026-12-24T11:30:45.686Z",
   "problems": [
     {
       "frontendId": "20",
@@ -404,6 +404,26 @@
           "path": "2124-check-if-all-as-appears-before-all-bs/2124-check-if-all-as-appears-before-all-bs.java",
           "sha": "e37dcbb5fc5e2c2f9996a822411f5e93aa0425ab",
           "lastSyncedAt": "2026-12-04T16:32:52.382Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2129",
+      "title": "Capitalize the Title",
+      "slug": "capitalize-the-title",
+      "problemName": "2129-capitalize-the-title",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/capitalize-the-title/",
+      "folderPath": "2129-capitalize-the-title/",
+      "readmePath": "2129-capitalize-the-title/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2129-capitalize-the-title.java",
+          "path": "2129-capitalize-the-title/2129-capitalize-the-title.java",
+          "sha": "a0947a50d0223d827ea840449d2432d379580731",
+          "lastSyncedAt": "2026-12-24T11:30:45.686Z"
         }
       ]
     },
