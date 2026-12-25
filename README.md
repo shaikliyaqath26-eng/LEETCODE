@@ -6,17 +6,16 @@ My daily Leetcode problem-solving journey.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 128 | 113 | 15 | 0 |
+| 129 | 114 | 15 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 16 days | 97 days | 123 |
+| 17 days | 97 days | 124 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-11 | 1 |
 | 2026-12-12 | 1 |
 | 2026-12-13 | 1 |
 | 2026-12-14 | 1 |
@@ -30,15 +29,16 @@ My daily Leetcode problem-solving journey.
 | 2026-12-22 | 1 |
 | 2026-12-23 | 2 |
 | 2026-12-24 | 1 |
+| 2026-12-25 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 68 | 53% |
-| Math | 43 | 34% |
+| Math | 43 | 33% |
 | Hash Table | 30 | 23% |
-| String | 26 | 20% |
+| String | 27 | 21% |
 | Two Pointers | 23 | 18% |
 | Sorting | 21 | 16% |
 | Simulation | 12 | 9% |
@@ -50,9 +50,9 @@ My daily Leetcode problem-solving journey.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 68 |
-| [Binary Search](Topics/binary-search/) | 8 |
+| [array](Topics/array/) | 0 |
 | [Binary Tree](Topics/binary-tree/) | 3 |
+| [binary-search](Topics/binary-search/) | 0 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 7 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 2 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
@@ -100,7 +100,7 @@ My daily Leetcode problem-solving journey.
 | [Simulation](Topics/simulation/) | 12 |
 | [Sorting](Topics/sorting/) | 21 |
 | [Stack](Topics/stack/) | 5 |
-| [String](Topics/string/) | 26 |
+| [String](Topics/string/) | 27 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tree](Topics/tree/) | 3 |
 | [Two Pointers](Topics/two-pointers/) | 23 |
