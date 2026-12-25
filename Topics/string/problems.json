@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-24T11:30:45.686Z",
+  "updatedAt": "2026-12-25T04:01:03.835Z",
   "problems": [
     {
       "frontendId": "20",
@@ -324,6 +324,26 @@
           "path": "1021-remove-outermost-parentheses/1021-remove-outermost-parentheses.c",
           "sha": "c38dd6f1c3ee4ec277fca2b5f4b3498ec4d3df94",
           "lastSyncedAt": "2026-12-04T16:25:50.451Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1446",
+      "title": "Consecutive Characters",
+      "slug": "consecutive-characters",
+      "problemName": "1446-consecutive-characters",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/consecutive-characters/",
+      "folderPath": "1446-consecutive-characters/",
+      "readmePath": "1446-consecutive-characters/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1446-consecutive-characters.java",
+          "path": "1446-consecutive-characters/1446-consecutive-characters.java",
+          "sha": "2cfcff35b794cc4f4a4b4171d6586cd742fec3ea",
+          "lastSyncedAt": "2026-12-25T04:01:03.835Z"
         }
       ]
     },
