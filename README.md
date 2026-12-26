@@ -6,7 +6,7 @@ My daily Leetcode problem-solving journey.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 130 | 115 | 15 | 0 |
+| 131 | 116 | 15 | 0 |
 
 ## Activity
 
@@ -29,7 +29,7 @@ My daily Leetcode problem-solving journey.
 | 2026-12-23 | 2 |
 | 2026-12-24 | 1 |
 | 2026-12-25 | 1 |
-| 2026-12-26 | 1 |
+| 2026-12-26 | 2 |
 
 ## Top Tags
 
@@ -37,8 +37,8 @@ My daily Leetcode problem-solving journey.
 | --- | ---: | ---: |
 | Array | 69 | 53% |
 | Math | 43 | 33% |
-| Hash Table | 31 | 24% |
-| String | 27 | 21% |
+| Hash Table | 32 | 24% |
+| String | 28 | 21% |
 | Two Pointers | 23 | 18% |
 | Sorting | 22 | 17% |
 | Simulation | 13 | 10% |
@@ -76,7 +76,7 @@ My daily Leetcode problem-solving journey.
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 3 |
 | [Hash Function](Topics/hash-function/) | 1 |
-| [Hash Table](Topics/hash-table/) | 31 |
+| [Hash Table](Topics/hash-table/) | 32 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
 | [Impartial Game](Topics/impartial-game/) | 2 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
@@ -100,7 +100,7 @@ My daily Leetcode problem-solving journey.
 | [Simulation](Topics/simulation/) | 13 |
 | [Sorting](Topics/sorting/) | 22 |
 | [Stack](Topics/stack/) | 5 |
-| [String](Topics/string/) | 27 |
+| [String](Topics/string/) | 28 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tree](Topics/tree/) | 3 |
 | [Two Pointers](Topics/two-pointers/) | 23 |
