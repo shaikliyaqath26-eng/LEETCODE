@@ -6,17 +6,16 @@ My daily Leetcode problem-solving journey.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 129 | 114 | 15 | 0 |
+| 130 | 115 | 15 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 17 days | 97 days | 124 |
+| 18 days | 97 days | 125 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-12 | 1 |
 | 2026-12-13 | 1 |
 | 2026-12-14 | 1 |
 | 2026-12-15 | 1 |
@@ -30,19 +29,20 @@ My daily Leetcode problem-solving journey.
 | 2026-12-23 | 2 |
 | 2026-12-24 | 1 |
 | 2026-12-25 | 1 |
+| 2026-12-26 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 68 | 53% |
+| Array | 69 | 53% |
 | Math | 43 | 33% |
-| Hash Table | 30 | 23% |
+| Hash Table | 31 | 24% |
 | String | 27 | 21% |
 | Two Pointers | 23 | 18% |
-| Sorting | 21 | 16% |
-| Simulation | 12 | 9% |
-| Counting | 11 | 9% |
+| Sorting | 22 | 17% |
+| Simulation | 13 | 10% |
+| Counting | 11 | 8% |
 | Binary Search | 8 | 6% |
 | Linked List | 8 | 6% |
 
@@ -50,9 +50,9 @@ My daily Leetcode problem-solving journey.
 
 | Topic | Problems |
 | --- | ---: |
-| [array](Topics/array/) | 0 |
+| [Array](Topics/array/) | 69 |
+| [Binary Search](Topics/binary-search/) | 8 |
 | [Binary Tree](Topics/binary-tree/) | 3 |
-| [binary-search](Topics/binary-search/) | 0 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 7 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 2 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
@@ -76,7 +76,7 @@ My daily Leetcode problem-solving journey.
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 3 |
 | [Hash Function](Topics/hash-function/) | 1 |
-| [Hash Table](Topics/hash-table/) | 30 |
+| [Hash Table](Topics/hash-table/) | 31 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
 | [Impartial Game](Topics/impartial-game/) | 2 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
@@ -97,8 +97,8 @@ My daily Leetcode problem-solving journey.
 | [Quickselect](Topics/quickselect/) | 1 |
 | [Recursion](Topics/recursion/) | 5 |
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
-| [Simulation](Topics/simulation/) | 12 |
-| [Sorting](Topics/sorting/) | 21 |
+| [Simulation](Topics/simulation/) | 13 |
+| [Sorting](Topics/sorting/) | 22 |
 | [Stack](Topics/stack/) | 5 |
 | [String](Topics/string/) | 27 |
 | [String Matching](Topics/string-matching/) | 1 |
