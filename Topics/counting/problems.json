@@ -5,7 +5,7 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-12-22T11:21:19.154Z",
+  "updatedAt": "2026-12-27T05:23:03.825Z",
   "problems": [
     {
       "frontendId": "169",
@@ -232,6 +232,26 @@
           "path": "3663-find-the-least-frequent-digit/3663-find-the-least-frequent-digit.java",
           "sha": "f56aa33c04653906b918c0560586abebcf4a4eac",
           "lastSyncedAt": "2026-12-15T11:07:51.663Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3843",
+      "title": "First Element with Unique Frequency",
+      "slug": "first-element-with-unique-frequency",
+      "problemName": "3843-first-element-with-unique-frequency",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/first-element-with-unique-frequency/",
+      "folderPath": "3843-first-element-with-unique-frequency/",
+      "readmePath": "3843-first-element-with-unique-frequency/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3843-first-element-with-unique-frequency.java",
+          "path": "3843-first-element-with-unique-frequency/3843-first-element-with-unique-frequency.java",
+          "sha": "f3a465e68494f2ae4063bf233b0a3ba35b67cc05",
+          "lastSyncedAt": "2026-12-27T05:23:03.825Z"
         }
       ]
     }
