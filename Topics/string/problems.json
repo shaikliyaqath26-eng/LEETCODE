@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-26T06:45:21.423Z",
+  "updatedAt": "2026-12-27T04:24:49.016Z",
   "problems": [
     {
       "frontendId": "20",
@@ -564,6 +564,26 @@
           "path": "3884-first-matching-character-from-both-ends/3884-first-matching-character-from-both-ends.java",
           "sha": "ddd9f56ac4097a7e6188e93eb78a22a765a4ba0c",
           "lastSyncedAt": "2026-12-10T11:10:57.258Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3894",
+      "title": "Traffic Signal Color",
+      "slug": "traffic-signal-color",
+      "problemName": "3894-traffic-signal-color",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/traffic-signal-color/",
+      "folderPath": "3894-traffic-signal-color/",
+      "readmePath": "3894-traffic-signal-color/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3894-traffic-signal-color.java",
+          "path": "3894-traffic-signal-color/3894-traffic-signal-color.java",
+          "sha": "d6e0b549e773890e60a2d6add3c1a35a6c4bbddb",
+          "lastSyncedAt": "2026-12-27T04:24:49.016Z"
         }
       ]
     }
