@@ -6,17 +6,16 @@ My daily Leetcode problem-solving journey.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 132 | 116 | 16 | 0 |
+| 133 | 117 | 16 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 18 days | 97 days | 125 |
+| 19 days | 97 days | 126 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-13 | 1 |
 | 2026-12-14 | 1 |
 | 2026-12-15 | 1 |
 | 2026-12-16 | 1 |
@@ -30,18 +29,19 @@ My daily Leetcode problem-solving journey.
 | 2026-12-24 | 1 |
 | 2026-12-25 | 1 |
 | 2026-12-26 | 3 |
+| 2026-12-27 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 70 | 53% |
-| Math | 43 | 33% |
+| Math | 44 | 33% |
 | Hash Table | 32 | 24% |
-| String | 28 | 21% |
+| String | 29 | 22% |
 | Two Pointers | 23 | 17% |
 | Sorting | 22 | 17% |
-| Simulation | 13 | 10% |
+| Simulation | 14 | 11% |
 | Counting | 11 | 8% |
 | Binary Search | 8 | 6% |
 | Bit Manipulation | 8 | 6% |
@@ -81,7 +81,7 @@ My daily Leetcode problem-solving journey.
 | [Impartial Game](Topics/impartial-game/) | 2 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 8 |
-| [Math](Topics/math/) | 43 |
+| [Math](Topics/math/) | 44 |
 | [Matrix](Topics/matrix/) | 1 |
 | [Memoization](Topics/memoization/) | 2 |
 | [Minimax](Topics/minimax-algorithm/) | 2 |
@@ -97,10 +97,10 @@ My daily Leetcode problem-solving journey.
 | [Quickselect](Topics/quickselect/) | 1 |
 | [Recursion](Topics/recursion/) | 5 |
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
-| [Simulation](Topics/simulation/) | 13 |
+| [Simulation](Topics/simulation/) | 14 |
 | [Sorting](Topics/sorting/) | 22 |
 | [Stack](Topics/stack/) | 5 |
-| [String](Topics/string/) | 28 |
+| [String](Topics/string/) | 29 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tree](Topics/tree/) | 3 |
 | [Two Pointers](Topics/two-pointers/) | 23 |
