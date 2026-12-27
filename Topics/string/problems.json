@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-27T04:24:49.016Z",
+  "updatedAt": "2026-12-27T04:48:21.070Z",
   "problems": [
     {
       "frontendId": "20",
@@ -344,6 +344,26 @@
           "path": "1446-consecutive-characters/1446-consecutive-characters.java",
           "sha": "2cfcff35b794cc4f4a4b4171d6586cd742fec3ea",
           "lastSyncedAt": "2026-12-25T04:01:03.835Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1556",
+      "title": "Thousand Separator",
+      "slug": "thousand-separator",
+      "problemName": "1556-thousand-separator",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/thousand-separator/",
+      "folderPath": "1556-thousand-separator/",
+      "readmePath": "1556-thousand-separator/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1556-thousand-separator.java",
+          "path": "1556-thousand-separator/1556-thousand-separator.java",
+          "sha": "d7736445d91aa2793ade603ade6cc54a88bd393a",
+          "lastSyncedAt": "2026-12-27T04:48:21.070Z"
         }
       ]
     },
