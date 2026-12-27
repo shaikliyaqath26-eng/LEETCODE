@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-26T17:40:52.798Z",
+  "updatedAt": "2026-12-27T05:23:03.825Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1312,6 +1312,26 @@
           "path": "3842-toggle-light-bulbs/3842-toggle-light-bulbs.java",
           "sha": "de1773e27f2432b7abac35b4ccf3f6893725da62",
           "lastSyncedAt": "2026-12-26T06:04:06.459Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3843",
+      "title": "First Element with Unique Frequency",
+      "slug": "first-element-with-unique-frequency",
+      "problemName": "3843-first-element-with-unique-frequency",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/first-element-with-unique-frequency/",
+      "folderPath": "3843-first-element-with-unique-frequency/",
+      "readmePath": "3843-first-element-with-unique-frequency/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3843-first-element-with-unique-frequency.java",
+          "path": "3843-first-element-with-unique-frequency/3843-first-element-with-unique-frequency.java",
+          "sha": "f3a465e68494f2ae4063bf233b0a3ba35b67cc05",
+          "lastSyncedAt": "2026-12-27T05:23:03.825Z"
         }
       ]
     },
