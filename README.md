@@ -6,7 +6,7 @@ My daily Leetcode problem-solving journey.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 134 | 118 | 16 | 0 |
+| 135 | 118 | 17 | 0 |
 
 ## Activity
 
@@ -29,20 +29,20 @@ My daily Leetcode problem-solving journey.
 | 2026-12-24 | 1 |
 | 2026-12-25 | 1 |
 | 2026-12-26 | 3 |
-| 2026-12-27 | 2 |
+| 2026-12-27 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 70 | 52% |
+| Array | 71 | 53% |
 | Math | 44 | 33% |
-| Hash Table | 32 | 24% |
+| Hash Table | 33 | 24% |
 | String | 30 | 22% |
 | Two Pointers | 23 | 17% |
 | Sorting | 22 | 16% |
 | Simulation | 14 | 10% |
-| Counting | 11 | 8% |
+| Counting | 12 | 9% |
 | Binary Search | 8 | 6% |
 | Bit Manipulation | 8 | 6% |
 
@@ -50,7 +50,7 @@ My daily Leetcode problem-solving journey.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 70 |
+| [Array](Topics/array/) | 71 |
 | [Binary Search](Topics/binary-search/) | 8 |
 | [Binary Tree](Topics/binary-tree/) | 3 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 8 |
@@ -61,7 +61,7 @@ My daily Leetcode problem-solving journey.
 | [Breadth-First Search](Topics/breadth-first-search/) | 3 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Bucket Sort](Topics/bucket-sort/) | 2 |
-| [Counting](Topics/counting/) | 11 |
+| [Counting](Topics/counting/) | 12 |
 | [Counting Sort](Topics/counting-sort/) | 1 |
 | [Depth-First Search](Topics/depth-first-search/) | 3 |
 | [Design](Topics/design/) | 1 |
@@ -76,7 +76,7 @@ My daily Leetcode problem-solving journey.
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 3 |
 | [Hash Function](Topics/hash-function/) | 1 |
-| [Hash Table](Topics/hash-table/) | 32 |
+| [Hash Table](Topics/hash-table/) | 33 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
 | [Impartial Game](Topics/impartial-game/) | 2 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
