@@ -6,7 +6,7 @@ My daily Leetcode problem-solving journey.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 133 | 117 | 16 | 0 |
+| 134 | 118 | 16 | 0 |
 
 ## Activity
 
@@ -29,19 +29,19 @@ My daily Leetcode problem-solving journey.
 | 2026-12-24 | 1 |
 | 2026-12-25 | 1 |
 | 2026-12-26 | 3 |
-| 2026-12-27 | 1 |
+| 2026-12-27 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 70 | 53% |
+| Array | 70 | 52% |
 | Math | 44 | 33% |
 | Hash Table | 32 | 24% |
-| String | 29 | 22% |
+| String | 30 | 22% |
 | Two Pointers | 23 | 17% |
-| Sorting | 22 | 17% |
-| Simulation | 14 | 11% |
+| Sorting | 22 | 16% |
+| Simulation | 14 | 10% |
 | Counting | 11 | 8% |
 | Binary Search | 8 | 6% |
 | Bit Manipulation | 8 | 6% |
@@ -100,7 +100,7 @@ My daily Leetcode problem-solving journey.
 | [Simulation](Topics/simulation/) | 14 |
 | [Sorting](Topics/sorting/) | 22 |
 | [Stack](Topics/stack/) | 5 |
-| [String](Topics/string/) | 29 |
+| [String](Topics/string/) | 30 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tree](Topics/tree/) | 3 |
 | [Two Pointers](Topics/two-pointers/) | 23 |
