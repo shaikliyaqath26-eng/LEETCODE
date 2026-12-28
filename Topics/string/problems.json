@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-27T04:48:21.070Z",
+  "updatedAt": "2026-12-28T11:26:09.229Z",
   "problems": [
     {
       "frontendId": "20",
@@ -384,6 +384,26 @@
           "path": "1614-maximum-nesting-depth-of-the-parentheses/1614-maximum-nesting-depth-of-the-parentheses.c",
           "sha": "338a6d6ab31fa7fc66b3c5d6d377b60a6cd65ffc",
           "lastSyncedAt": "2026-12-04T16:27:11.970Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1624",
+      "title": "Largest Substring Between Two Equal Characters",
+      "slug": "largest-substring-between-two-equal-characters",
+      "problemName": "1624-largest-substring-between-two-equal-characters",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/largest-substring-between-two-equal-characters/",
+      "folderPath": "1624-largest-substring-between-two-equal-characters/",
+      "readmePath": "1624-largest-substring-between-two-equal-characters/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1624-largest-substring-between-two-equal-characters.java",
+          "path": "1624-largest-substring-between-two-equal-characters/1624-largest-substring-between-two-equal-characters.java",
+          "sha": "300586b8cda77ffb4bae596b57d47841eea03b47",
+          "lastSyncedAt": "2026-12-28T11:26:09.229Z"
         }
       ]
     },
