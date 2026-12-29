@@ -6,17 +6,16 @@ My daily Leetcode problem-solving journey.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 136 | 119 | 17 | 0 |
+| 137 | 120 | 17 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 20 days | 97 days | 127 |
+| 21 days | 97 days | 128 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-15 | 1 |
 | 2026-12-16 | 1 |
 | 2026-12-17 | 1 |
 | 2026-12-18 | 2 |
@@ -30,6 +29,7 @@ My daily Leetcode problem-solving journey.
 | 2026-12-26 | 3 |
 | 2026-12-27 | 3 |
 | 2026-12-28 | 1 |
+| 2026-12-29 | 1 |
 
 ## Top Tags
 
@@ -37,12 +37,12 @@ My daily Leetcode problem-solving journey.
 | --- | ---: | ---: |
 | Array | 71 | 52% |
 | Math | 44 | 32% |
-| Hash Table | 34 | 25% |
-| String | 31 | 23% |
+| Hash Table | 35 | 26% |
+| String | 32 | 23% |
 | Two Pointers | 23 | 17% |
 | Sorting | 22 | 16% |
 | Simulation | 14 | 10% |
-| Counting | 12 | 9% |
+| Counting | 13 | 9% |
 | Binary Search | 8 | 6% |
 | Bit Manipulation | 8 | 6% |
 
@@ -61,7 +61,7 @@ My daily Leetcode problem-solving journey.
 | [Breadth-First Search](Topics/breadth-first-search/) | 3 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Bucket Sort](Topics/bucket-sort/) | 2 |
-| [Counting](Topics/counting/) | 12 |
+| [Counting](Topics/counting/) | 13 |
 | [Counting Sort](Topics/counting-sort/) | 1 |
 | [Depth-First Search](Topics/depth-first-search/) | 3 |
 | [Design](Topics/design/) | 1 |
@@ -76,7 +76,7 @@ My daily Leetcode problem-solving journey.
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 3 |
 | [Hash Function](Topics/hash-function/) | 1 |
-| [Hash Table](Topics/hash-table/) | 34 |
+| [Hash Table](Topics/hash-table/) | 35 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
 | [Impartial Game](Topics/impartial-game/) | 2 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
@@ -100,7 +100,7 @@ My daily Leetcode problem-solving journey.
 | [Simulation](Topics/simulation/) | 14 |
 | [Sorting](Topics/sorting/) | 22 |
 | [Stack](Topics/stack/) | 5 |
-| [String](Topics/string/) | 31 |
+| [String](Topics/string/) | 32 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tree](Topics/tree/) | 3 |
 | [Two Pointers](Topics/two-pointers/) | 23 |
