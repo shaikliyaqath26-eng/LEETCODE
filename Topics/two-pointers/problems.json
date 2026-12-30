@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-21T11:37:31.899Z",
+  "updatedAt": "2026-12-30T09:07:33.285Z",
   "problems": [
     {
       "frontendId": "11",
@@ -344,6 +344,26 @@
           "path": "0922-sort-array-by-parity-ii/0922-sort-array-by-parity-ii.java",
           "sha": "2cb55d602ac7bda4110b9ea125843485751d1c70",
           "lastSyncedAt": "2026-12-04T16:32:57.900Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "977",
+      "title": "Squares of a Sorted Array",
+      "slug": "squares-of-a-sorted-array",
+      "problemName": "0977-squares-of-a-sorted-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/squares-of-a-sorted-array/",
+      "folderPath": "0977-squares-of-a-sorted-array/",
+      "readmePath": "0977-squares-of-a-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0977-squares-of-a-sorted-array.java",
+          "path": "0977-squares-of-a-sorted-array/0977-squares-of-a-sorted-array.java",
+          "sha": "706ddf3970aa00627c83352059107b76a40b5524",
+          "lastSyncedAt": "2026-12-30T09:07:33.285Z"
         }
       ]
     },
