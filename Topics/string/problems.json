@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2027-01-02T10:47:47.141Z",
+  "updatedAt": "2027-01-02T10:53:29.745Z",
   "problems": [
     {
       "frontendId": "20",
@@ -664,6 +664,26 @@
           "path": "3894-traffic-signal-color/3894-traffic-signal-color.java",
           "sha": "d6e0b549e773890e60a2d6add3c1a35a6c4bbddb",
           "lastSyncedAt": "2026-12-27T04:24:49.016Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3931",
+      "title": "Check Adjacent Digit Differences",
+      "slug": "check-adjacent-digit-differences",
+      "problemName": "3931-check-adjacent-digit-differences",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-adjacent-digit-differences/",
+      "folderPath": "3931-check-adjacent-digit-differences/",
+      "readmePath": "3931-check-adjacent-digit-differences/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3931-check-adjacent-digit-differences.java",
+          "path": "3931-check-adjacent-digit-differences/3931-check-adjacent-digit-differences.java",
+          "sha": "9c02dc0b11e2eae07da7cd2f7212af8c2a0d734b",
+          "lastSyncedAt": "2027-01-02T10:53:29.745Z"
         }
       ]
     }
